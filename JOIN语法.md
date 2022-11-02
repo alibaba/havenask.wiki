@@ -49,7 +49,7 @@ ON
 ```
 
 ## 注意
-1. 两张分区表join， 要求join字段必须包含Hash字段，用来保证可以在Searcher上执行join。用户可以关闭此检查，[参考](https://yuque.antfin-inc.com/aios/ma3kfo/vfrlw2)。
+1. 两张分区表join， 要求join字段必须包含Hash字段，用来保证可以在Searcher上执行join。用户可以关闭此检查，[参考](https://github.com/alibaba/havenask/wiki/kvpair%E5%AD%90%E5%8F%A5)。
 2. 分区表和广播表join， 或者两张广播表join，没有join字段的限制。
 3. 在用户保证数据分布的情况下，支持单值字段和多值字段join。
 * 使用 MULTICAST ，将多值字段转换为单值字段，再join
