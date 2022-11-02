@@ -8,7 +8,7 @@
 * 文档格式
 * 分析器
 * 索引
-* SQL检索
+* [SQL检索](https://github.com/alibaba/havenask/wiki/SQL)
     * 查询语法
     * 自定义函数
     * 查询结果解析
