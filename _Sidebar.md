@@ -33,7 +33,7 @@
         * [UDF](https://github.com/alibaba/havenask/wiki/UDF)
            * [使用介绍](https://github.com/alibaba/havenask/wiki/%E4%BD%BF%E7%94%A8%E4%BB%8B%E7%BB%8D)
         * [UDAF](https://github.com/alibaba/havenask/wiki/UDAF)
-           * [使用介绍]()
+           * [使用介绍](https://github.com/alibaba/havenask/wiki/UDAF%E4%BD%BF%E7%94%A8%E4%BB%8B%E7%BB%8D)
            * [执行机制]()
         * [TVF]()
     * 查询结果解析
