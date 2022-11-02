@@ -21,4 +21,8 @@
 * dependency_table：需要加载的表。
 * cluster_config：一些集群相关的配置。
   * hash_mode：集群数据的hash方式，主要包括hash字段和使用的hash函数。
+* query_config：query执行时的默认参数。
+  * default_index：query中没有指定索引名时，默认查询的索引。
+  * default_operator： 查询词分词后默认使用的连接符，可以是AND、OR。
+  * table_name：默认查询的索引表名。
 
