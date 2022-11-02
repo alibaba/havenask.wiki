@@ -12,7 +12,7 @@ ON
 ```
 
 * <strong>说明</strong> 数据会膨胀，性能比较差
-* <strong>说明</strong> 链接的表类型为KV/KKV/Summary时，该表的查询条件中必须包含PK等值条件，参考“[使用限制](https://yuque.antfin-inc.com/aios/sql/sg63ac#leTqE)”。
+* <strong>说明</strong> 链接的表类型为KV/KKV/Summary时，该表的查询条件中必须包含PK等值条件，参考“[使用限制](https://github.com/alibaba/havenask/wiki/KV%E3%80%81KVV%E6%9F%A5%E8%AF%A2#3-%E4%BD%BF%E7%94%A8%E9%99%90%E5%88%B6)”。
 
 ### Hash Join
 * 用于包含等值条件的join
@@ -29,8 +29,8 @@ ON
   t1.id = t2.id
 ```
 
-* <strong>说明</strong> 默认生成的优化计划不一定是hash join，可通过[hint](https://yuque.antfin-inc.com/aios/sql/dk7ybv#jlpNF)指定hash join
-* <strong>说明</strong> 链接的表类型为KV/KKV/Summary时，该表的查询条件中必须包含PK等值条件，参考“[使用限制](https://yuque.antfin-inc.com/aios/sql/sg63ac#leTqE)”。
+* <strong>说明</strong> 默认生成的优化计划不一定是hash join，可通过[hint](https://github.com/alibaba/havenask/wiki/Hint#%E5%86%85%E7%BD%AEhint)指定hash join
+* <strong>说明</strong> 链接的表类型为KV/KKV/Summary时，该表的查询条件中必须包含PK等值条件，参考“[使用限制](https://github.com/alibaba/havenask/wiki/KV%E3%80%81KVV%E6%9F%A5%E8%AF%A2#3-%E4%BD%BF%E7%94%A8%E9%99%90%E5%88%B6)”。
 
 
 ### Lookup Join
@@ -51,7 +51,7 @@ ON
 
 * <strong>说明</strong> 等值条件的一边是建索引的字段才可以开启lookup join优化
 * <strong>说明</strong> 支持等值条件部分字段建索引(>=3.7.5)
-* <strong>说明</strong> iquan默认生成的优化计划不一定是lookup join，可通过[hint](https://yuque.antfin-inc.com/aios/sql/dk7ybv#jlpNF)指定lookup join
+* <strong>说明</strong> iquan默认生成的优化计划不一定是lookup join，可通过[hint](https://github.com/alibaba/havenask/wiki/Hint#%E5%86%85%E7%BD%AEhint)指定lookup join
 * <strong>说明</strong> 链接的表类型为KV/KKV/Summary时
-  * 该表的查询条件中必须包含PK等值条件，参考“[使用限制](https://yuque.antfin-inc.com/aios/sql/sg63ac#leTqE)”。
+  * 该表的查询条件中必须包含PK等值条件，参考“[使用限制](https://github.com/alibaba/havenask/wiki/KV%E3%80%81KVV%E6%9F%A5%E8%AF%A2#3-%E4%BD%BF%E7%94%A8%E9%99%90%E5%88%B6)”。
   * 或者，join的等值条件部分包含PK字段
