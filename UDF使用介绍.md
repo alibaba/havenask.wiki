@@ -37,10 +37,6 @@ UDF 使用介绍
 | [aitheta](#zW1vg) | 用于aitheta向量召回检索 | >=3.9.0 |
 | [index](#pU3C1) | 对多值字段按给定下标取值 | ALL, 需要配置 |
 | [array_slice](#zdOEa) | 对多值字段按给起始下标和长度，取子集 | 未发布 |
-|  |  | <br /> |
-|  |  | <br /> |
-|  |  |  |
-|  |  |  |
 
 
 <a name="CAGWf"></a>
