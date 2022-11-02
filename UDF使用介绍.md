@@ -270,7 +270,7 @@ SELECT nid, price, brand, size FROM phone
 
 - 备注
 
-QUERY udf的参数2是通过HA3 query语法解析器解析的，HA3 query语法可以参考 [[ha3 query clause]()] 一节。当参数2填入的是常量字符串，代入HA3 query需要注意将前后单引号去掉，如QUERY(title, 'Huawei手机 OPPO手机')等价于HA3查询query=Huawei手机 OPPO手机。如果需要在query描述内部加引号，如形为query='Huawei手机' AND 'OPPO手机' 的HA3查询串，QUERY udf中的等价形式为 QUERY(title, '''Huawei手机'' AND ''OPPO手机''')。
+QUERY udf的参数2是通过HA3 query语法解析器解析的，HA3 query语法可以参考 [[query子句](https://github.com/alibaba/havenask/wiki/Query%E5%AD%90%E5%8F%A5)] 一节。当参数2填入的是常量字符串，代入HA3 query需要注意将前后单引号去掉，如QUERY(title, 'Huawei手机 OPPO手机')等价于HA3查询query=Huawei手机 OPPO手机。如果需要在query描述内部加引号，如形为query='Huawei手机' AND 'OPPO手机' 的HA3查询串，QUERY udf中的等价形式为 QUERY(title, '''Huawei手机'' AND ''OPPO手机''')。
 
 - 典型错误
 | 错误类型 | 错误形式 | 正确形式 |
