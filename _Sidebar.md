@@ -31,7 +31,7 @@
             * [使用限制](https://github.com/alibaba/havenask/wiki/%E4%BD%BF%E7%94%A8%E9%99%90%E5%88%B6)
     * [自定义函数](https://github.com/alibaba/havenask/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%87%BD%E6%95%B0)
         * [UDF](https://github.com/alibaba/havenask/wiki/UDF)
-           * [使用介绍](https://github.com/alibaba/havenask/wiki/%E4%BD%BF%E7%94%A8%E4%BB%8B%E7%BB%8D)
+           * [使用介绍](https://github.com/alibaba/havenask/wiki/UDF%E4%BD%BF%E7%94%A8%E4%BB%8B%E7%BB%8D)
         * [UDAF](https://github.com/alibaba/havenask/wiki/UDAF)
            * [使用介绍](https://github.com/alibaba/havenask/wiki/UDAF%E4%BD%BF%E7%94%A8%E4%BB%8B%E7%BB%8D)
            * [执行机制](https://github.com/alibaba/havenask/wiki/%E6%89%A7%E8%A1%8C%E6%9C%BA%E5%88%B6)
