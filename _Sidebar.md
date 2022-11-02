@@ -29,4 +29,11 @@
         * [kvpair子句](https://github.com/alibaba/havenask/wiki/kvpair%E5%AD%90%E5%8F%A5)
         * [SQL语法](https://github.com/alibaba/havenask/wiki/SQL%E8%AF%AD%E6%B3%95)
     * [自定义函数](https://github.com/alibaba/havenask/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%87%BD%E6%95%B0)
+        * [UDF]()
+           * [使用介绍]()
+        * [UDAF]()
+           * [使用介绍]()
+           * [执行机制]()
+        * [TVF]()
     * 查询结果解析
+        * [查询结果解读]()
