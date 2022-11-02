@@ -30,7 +30,7 @@
             * [查询语句](https://github.com/alibaba/havenask/wiki/%E6%9F%A5%E8%AF%A2%E8%AF%AD%E5%8F%A5)
     * [自定义函数](https://github.com/alibaba/havenask/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%87%BD%E6%95%B0)
         * [UDF](https://github.com/alibaba/havenask/wiki/UDF)
-           * [使用介绍]()
+           * [使用介绍](https://github.com/alibaba/havenask/wiki/%E4%BD%BF%E7%94%A8%E4%BB%8B%E7%BB%8D)
         * [UDAF]()
            * [使用介绍]()
            * [执行机制]()
