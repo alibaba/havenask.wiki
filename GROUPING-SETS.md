@@ -1,7 +1,7 @@
-### 简介
+## 简介
 Grouping Sets是对SQL中的Group By语句的扩展。允许用户采用多种方式对结果分组，而不必使用多个SELECT语句来实现这一目的。这样能够使引擎给出更简练的执行计划，从而提高执行性能。
 
-### 示例
+## 示例
 ```
 SELECT brand,size,SUM(price) AS sp 
 FROM phone 
