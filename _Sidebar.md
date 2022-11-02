@@ -16,6 +16,9 @@
    * 倒排索引
        * [倒排索引介绍](https://github.com/alibaba/havenask/wiki/%E5%80%92%E6%8E%92%E7%B4%A2%E5%BC%95%E4%BB%8B%E7%BB%8D)
        * [倒排索引类型](https://github.com/alibaba/havenask/wiki/%E5%80%92%E6%8E%92%E7%B4%A2%E5%BC%95%E7%B1%BB%E5%9E%8B)
+   * 正排索引
+       * [正排索引介绍](https://github.com/alibaba/havenask/wiki/%E6%AD%A3%E6%8E%92%E7%B4%A2%E5%BC%95%E4%BB%8B%E7%BB%8D)
+       * [正排索引特性](https://github.com/alibaba/havenask/wiki/%E6%AD%A3%E6%8E%92%E7%B4%A2%E5%BC%95%E7%89%B9%E6%80%A7)
 * [SQL检索](https://github.com/alibaba/havenask/wiki/SQL)
     * [查询](https://github.com/alibaba/havenask/wiki/%E6%9F%A5%E8%AF%A2)
         * [查询语法](https://github.com/alibaba/havenask/wiki/%E6%9F%A5%E8%AF%A2%E8%AF%AD%E6%B3%95)
