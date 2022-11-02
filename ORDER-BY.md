@@ -26,7 +26,7 @@ SELECT nid, brand, price, size FROM phone ORDER BY price LIMIT 1000
 SELECT nid, brand, price, size FROM phone ORDER BY price ASC LIMIT 1000
 ```
 
-3.多字段排序
+3. 多字段排序
 
 ```
 SELECT nid, brand, price, size FROM phone ORDER BY size DESC, price DESC LIMIT 1000
