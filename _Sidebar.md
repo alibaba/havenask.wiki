@@ -1,5 +1,5 @@
 * havenask引擎基础
-   * havenask引擎介绍
+   * [快速开始](https://github.com/alibaba/havenask/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
    * 名称解释
 * [配置havenask引擎](https://github.com/alibaba/havenask/wiki/%E9%85%8D%E7%BD%AE%E9%97%AE%E5%A4%A9%E5%BC%95%E6%93%8E)
    * [离线配置](https://github.com/alibaba/havenask/wiki/%E7%A6%BB%E7%BA%BF%E9%85%8D%E7%BD%AE)
