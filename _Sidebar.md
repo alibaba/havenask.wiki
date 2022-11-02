@@ -22,7 +22,7 @@
    * 摘要索引
        * [摘要索引](https://github.com/alibaba/havenask/wiki/%E6%91%98%E8%A6%81%E7%B4%A2%E5%BC%95)
 * [SQL检索](https://github.com/alibaba/havenask/wiki/SQL)
-   * [查询方式](https://github.com/alibaba/havenask/wiki/%E6%9F%A5%E8%AF%A2%E6%96%B9%E5%BC%8F)
+   * [查询语法](https://github.com/alibaba/havenask/wiki/%E6%9F%A5%E8%AF%A2%E6%96%B9%E5%BC%8F)
         * [query子句](https://github.com/alibaba/havenask/wiki/Query%E5%AD%90%E5%8F%A5)
         * [kvpair子句](https://github.com/alibaba/havenask/wiki/kvpair%E5%AD%90%E5%8F%A5)
         * [SQL语法](https://github.com/alibaba/havenask/wiki/SQL%E8%AF%AD%E6%B3%95)
