@@ -226,7 +226,7 @@ FROM
         daogou.id = company.company_id
 ```
 
-#### left outer join默认值 
+### left outer join默认值 
 
 当左表无法join到右表数据时，右表字段会填默认值，join attr 支持修改默认值，每种类型支持一个默认值
 
