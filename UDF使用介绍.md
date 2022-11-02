@@ -3,20 +3,6 @@ UDF 使用介绍
 <a name="GHATz"></a>
 ## 内置UDF列表
 <a name="lvxHf"></a>
-#### 数学函数
-| 函数名 | 功能简介 | 版本 |
-| --- | --- | --- |
-| rand | <br /> | 未发布 |
-| %(mod) |  | 未发布 |
-
-<a name="mvM4U"></a>
-#### 字符串函数
-| 函数名 | 功能简介 | 版本 |
-| --- | --- | --- |
-| concat | <br /> | 未发布 |
-| split_part |  | 未发布 |
-| substr |  | 未发布 |
-| length |  | 未发布 |
 
 <a name="ad3GU"></a>
 #### 复杂类型函数
@@ -31,12 +17,7 @@ UDF 使用介绍
 | [rangevalue](#vu5UD) | 按范围将字段值做映射 | >=3.7.5 |
 | [sphere_distance](sphere_distance) | 计算经纬度距离 | >=3.7.5 |
 | [ha_in](#NNN5S) | 判断字段值在给定集合内 | >=3.7.5 |
-| [not_ha_in](#G820Z) | 判断字段值不在给定集合内 | 未发布 |
-| [range](#bDcWU) | 判断字段值在给定区间内 | >=3.9.0 |
-| [normalizescore](#qvEJr) | 对字段值作规整 | >=3.9.0 |
-| [aitheta](#zW1vg) | 用于aitheta向量召回检索 | >=3.9.0 |
 | [index](#pU3C1) | 对多值字段按给定下标取值 | ALL, 需要配置 |
-| [array_slice](#zdOEa) | 对多值字段按给起始下标和长度，取子集 | 未发布 |
 
 
 <a name="CAGWf"></a>
@@ -418,161 +399,6 @@ USE_TIME: 32.141ms, ROW_COUNT: 2
                 577150359640 |
 ```
 
-<a name="u6CG8"></a>
-#### 
-<a name="DDqfZ"></a>
-#### not_ha_in
-
-- 原型
-```
-boolean not_ha_in(int32 v, const string desc, [const string sep])
-boolean not_ha_in(ARRAY<int32> v, const string desc, [const string sep])
-boolean not_ha_in(int64 v, const string desc, [const string sep])
-boolean not_ha_in(ARRAY<int64> v, const string desc, [const string sep])
-boolean not_ha_in(string v, const string desc, [const string sep])
-boolean not_ha_in(ARRAY<string> v, const string desc, [const string sep])
-```
-
-- 说明
-
-类似notcontain的用法，判断描述内容是否不存在于v字段中
-
-- 参数
-
-参数v：字段，支持单值多值类型<br />参数desc：常量描述，可表述多个项，v满足其中一项即可过滤<br />参数sep：可选项，分隔符，拆个参数desc内容成多项，默认`|`
-
-- 返回值
-
-判断v是否不满足desc描述
-
-- 示例
-
-使用`not_ha_in`，检索nid字段值在[1,2,3]的所有记录
-<a name="MSdHQ"></a>
-#### range
-
-- 原型
-```
-boolean range(int8 v, const string rangeDesc)
-boolean range(uint8 v, const string rangeDesc)
-boolean range(int16 v, const string rangeDesc)
-boolean range(uint16 v, const string rangeDesc)
-boolean range(int32 v, const string rangeDesc)
-boolean range(uint32 v, const string rangeDesc)
-boolean range(int64 v, const string rangeDesc)
-boolean range(uint64 v, const string rangeDesc)
-boolean range(float v, const string rangeDesc)
-boolean range(double v, const string rangeDesc)
-```
-
-- 说明
-
-判断正排字段值是否在某一个区间
-
-- 参数
-
-参数v：字段，支持单值数值类型<br />参数rangeDesc：常量，描述数值范围区间，**支持开、闭与半开半闭区间**
-
-- 返回值
-
-判断v是否在rangeDesc描述范围内，下表为支持的写法及返回值
-
-| 调用写法示例 | 返回值 |
-| --- | --- |
-| range(v, "[0, 100]") | 0<=v<=100 |
-| range(v, "(0, 100)") | 0<v<100 |
-| range(v, "[0, 100)") | 0<=v<100 |
-| range(v, "(0, 100]") | 0<v<=100 |
-| range(v, "(0,)")<br />range(v, "(0,]") | 0<v |
-| range(v, "[0,)")<br />range(v, "[0,]") | 0<=v |
-| range(v, "(,100)")<br />range(v, "[,100)") | v<100 |
-| range(v, "(,100]")<br />range(v, "[,100]") | v<=100 |
-| range(v, "(,)")<br />range(v, "[,]")<br />range(v, "[,)")<br />range(v, "(,]") | true |
-
-    此外，rangeDesc还支持用"!"符号写于行首，表示对意向区间取反
-
-- 示例
-
-使用`range`
-```sql
-SELECT nid FROM phone where range(price,"(127.0,30.0)")
-SELECT nid FROM phone where range(price,"!(127.0,30.0)")
-```
-<a name="OB5Kz"></a>
-#### 
-<a name="VA0F7"></a>
-#### normalizescore
-
-- 原型
-```
-double normalizescore(int8 v, const string defaultScore)
-double normalizescore(uint8 v, const string defaultScore)
-double normalizescore(int16 v, const string defaultScore)
-double normalizescore(uint16 v, const string defaultScore)
-double normalizescore(int32 v, const string defaultScore)
-double normalizescore(uint32 v, const string defaultScore)
-double normalizescore(int64 v, const string defaultScore)
-double normalizescore(uint64 v, const string defaultScore)
-double normalizescore(float v, const string defaultScore)
-double normalizescore(double v, const string defaultScore)
-```
-
-- 说明
-
-对入参字段v作规整化处理，转换为double类型，已初始化返回原值，未初始化返回defaultScore
-
-- 参数
-
-参数v：字段，支持单值数值类型<br />参数defaultScore：常量描述，必须为能转换为合法double类型的字符串
-
-- 返回值
-
-v若已初始化返回原值，未初始化返回defaultScore
-
-- 示例
-```sql
-对于拥有字段price的3个doc，原始内容如下:
-doc1: price=1.0
-doc2: price= (未初始化)
-doc3: price=2.0
-
-执行
-select normalizescore(price, "1000.0") as normalized_score from phone
-
-USE_TIME: 32.141ms, ROW_COUNT: 2
-
-------------------------------- TABLE INFO ---------------------------
-          normalized_score(double) |
-                            1.0    |
-                            1000.0 |
-                            2.0.   |
-```
-<a name="J25cj"></a>
-#### aitheta
-
-- 原型
-```
-boolean aitheta(const string biz_name, const string kvpair_desc)
-```
-
-- 说明
-
-用于aitheta向量召回检索，具体使用方法看 深度模型在 HA3/SQL 中的使用(敬请期待)
-
-- 参数
-
-参数biz_name：常量string描述，对应的模型名<br />参数kvpair_desc：常量string描述，kapair形式，内容包含 topk，category，qinfo等信息
-
-- 返回值
-
-判断item侧向量是否属于与user向量最接近的topk个
-
-- 示例
-
-具体使用查看 深度模型在 HA3/SQL 中的使用(敬请期待)
-<a name="A2ZKg"></a>
-## 
-<a name="wQtIS"></a>
 #### index
 
 - 原型
