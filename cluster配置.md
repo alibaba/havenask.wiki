@@ -9,7 +9,7 @@ cluster配置中同时包含在线部分 (ha3) 配置和离线 (build_service) �
 - cluster_config, cluster相关配置。
 - slow_node_detect_config, 针对cluster级别的慢节点检测配置
 
-一个完整的cluster配置文件in0_cluster.json如下所示：
+一个完整的cluster配置文件in0_cluster.json示例如下：
 ```
 {
     "build_option_config" : {
