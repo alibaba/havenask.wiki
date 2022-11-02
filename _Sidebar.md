@@ -1,7 +1,7 @@
-* 问天引擎基础
-   * 问天引擎介绍
+* havenask引擎基础
+   * havenask引擎介绍
    * 名称解释
-* [配置问天引擎](https://github.com/alibaba/havenask/wiki/%E9%85%8D%E7%BD%AE%E9%97%AE%E5%A4%A9%E5%BC%95%E6%93%8E)
+* [配置havenask引擎](https://github.com/alibaba/havenask/wiki/%E9%85%8D%E7%BD%AE%E9%97%AE%E5%A4%A9%E5%BC%95%E6%93%8E)
    * [离线配置](https://github.com/alibaba/havenask/wiki/%E7%A6%BB%E7%BA%BF%E9%85%8D%E7%BD%AE)
    * [在线配置](https://github.com/alibaba/havenask/wiki/%E5%9C%A8%E7%BA%BF%E9%85%8D%E7%BD%AE)
 * [数据类型](https://github.com/alibaba/havenask/wiki/%E5%BC%95%E6%93%8E%E5%86%85%E7%BD%AE%E5%AD%97%E6%AE%B5%E7%B1%BB%E5%9E%8B)
