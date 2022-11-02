@@ -217,7 +217,7 @@ boolean QUERY(const string a, const string b, const string c)
 
 - 参数
 
-参数a：输入为常量string 类型，会作为默认索引字段，[default_index]()<br />参数b：输入为常量string 类型，内容为字符串描述内容<br />会拼到query解析中，可用于[range索引]()<br />参数c：可选项，可描述内容包含分词器，停用词等，用于b中内容的分词：<br />使用`:` `,` 分隔每一项<br />主要通过下以关键词设置，[详情见](#vO6wN)：
+参数a：输入为常量string 类型，会作为默认索引字段，[default_index]()<br />参数b：输入为常量string 类型，内容为字符串描述内容<br />会拼到query解析中，可用于[range索引]()<br />参数c：可选项，可描述内容包含分词器，停用词等，用于b中内容的分词：<br />使用`:` `,` 分隔每一项<br />主要通过下以关键词设置：
 
       - global_analyzer
       - specific_index_analyzer
