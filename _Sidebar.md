@@ -2,8 +2,8 @@
    * 问天引擎介绍
    * 名称解释
 * 配置问天引擎
-   * 在线配置
    * 离线配置
+   * 在线配置
 * 数据类型
    * [字段类型与数据库表字段类型的对应关系](https://github.com/alibaba/havenask/wiki/%E5%AD%97%E6%AE%B5%E7%B1%BB%E5%9E%8B%E4%B8%8E%E6%95%B0%E6%8D%AE%E5%BA%93%E8%A1%A8%E5%AD%97%E6%AE%B5%E7%B1%BB%E5%9E%8B%E7%9A%84%E5%AF%B9%E5%BA%94%E5%85%B3%E7%B3%BB)
    * [引擎内置字段类型](https://github.com/alibaba/havenask/wiki/%E5%BC%95%E6%93%8E%E5%86%85%E7%BD%AE%E5%AD%97%E6%AE%B5%E7%B1%BB%E5%9E%8B)
