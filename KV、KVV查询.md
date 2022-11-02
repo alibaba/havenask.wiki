@@ -1,5 +1,5 @@
 ## 描述
-KV、KKV查询用于支持HA3中的KV表和KKV表，Iquan管理KV表和KKV表的注册信息。
+KV、KKV查询用于支持havenask中的KV表和KKV表，Iquan管理KV表和KKV表的注册信息。
 
 KV、KKV查询时必须包含PK条件（详情见下文“使用限制”）。
 
