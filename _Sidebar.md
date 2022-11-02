@@ -10,5 +10,9 @@
 * 索引
 * [SQL检索](https://github.com/alibaba/havenask/wiki/SQL)
     * [查询](https://github.com/alibaba/havenask/wiki/%E6%9F%A5%E8%AF%A2)
+        * [查询语法](https://github.com/alibaba/havenask/wiki/%E6%9F%A5%E8%AF%A2%E8%AF%AD%E6%B3%95)
+        * query子句
+        * kvpair子句
+        * SQL语法
     * 自定义函数
     * 查询结果解析
