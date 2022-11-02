@@ -7,7 +7,7 @@
 * 数据类型
    * [字段类型与数据库表字段类型的对应关系](https://github.com/alibaba/havenask/wiki/%E5%AD%97%E6%AE%B5%E7%B1%BB%E5%9E%8B%E4%B8%8E%E6%95%B0%E6%8D%AE%E5%BA%93%E8%A1%A8%E5%AD%97%E6%AE%B5%E7%B1%BB%E5%9E%8B%E7%9A%84%E5%AF%B9%E5%BA%94%E5%85%B3%E7%B3%BB)
    * [引擎内置字段类型](https://github.com/alibaba/havenask/wiki/%E5%BC%95%E6%93%8E%E5%86%85%E7%BD%AE%E5%AD%97%E6%AE%B5%E7%B1%BB%E5%9E%8B)
-* 文档格式[文档格式](https://github.com/alibaba/havenask/wiki/%E6%96%87%E6%A1%A3%E6%A0%BC%E5%BC%8F)
+* [文档格式](https://github.com/alibaba/havenask/wiki/%E6%96%87%E6%A1%A3%E6%A0%BC%E5%BC%8F)
 * 分析器
 * 索引
 * [SQL检索](https://github.com/alibaba/havenask/wiki/SQL)
