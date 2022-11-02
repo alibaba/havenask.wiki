@@ -88,4 +88,4 @@
 
 # 其他
 - schema支持的字段类型请参考[引擎内置字段类型](https://github.com/alibaba/havenask/wiki/%E5%BC%95%E6%93%8E%E5%86%85%E7%BD%AE%E5%AD%97%E6%AE%B5%E7%B1%BB%E5%9E%8B)
-- 索引类型请参考
+- 索引类型详情请参考[索引](https://github.com/alibaba/havenask/wiki/%E7%B4%A2%E5%BC%95)
