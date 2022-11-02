@@ -1,7 +1,7 @@
 * 问天引擎基础
    * 问天引擎介绍
    * 名称解释
-* 配置问天引擎
+* [配置问天引擎](https://github.com/alibaba/havenask/wiki/%E9%85%8D%E7%BD%AE%E9%97%AE%E5%A4%A9%E5%BC%95%E6%93%8E)
    * 离线配置
    * 在线配置
 * 数据类型
