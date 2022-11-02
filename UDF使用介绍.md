@@ -561,7 +561,7 @@ boolean aitheta(const string biz_name, const string kvpair_desc)
 
 - 说明
 
-用于aitheta向量召回检索，具体使用方法看 [深度模型在 HA3/SQL 中的使用]()
+用于aitheta向量召回检索，具体使用方法看 深度模型在 HA3/SQL 中的使用(敬请期待)
 
 - 参数
 
@@ -573,7 +573,7 @@ boolean aitheta(const string biz_name, const string kvpair_desc)
 
 - 示例
 
-具体使用查看 [深度模型在 HA3/SQL 中的使用]()
+具体使用查看 深度模型在 HA3/SQL 中的使用(敬请期待)
 <a name="A2ZKg"></a>
 ## 
 <a name="wQtIS"></a>
