@@ -1,7 +1,7 @@
-### 描述
+## 描述
 Group By用来对一个或者多个字段聚合，以此算出相应的数据，比如最大值、最小值、平均值等。
 
-### 语法格式
+## 语法格式
 ```
 select:
     SELECT [ ALL | DISTINCT ]
@@ -12,7 +12,7 @@ select:
     [ HAVING booleanExpression ]
 ```
 
-### 内置UDAF函数
+## 内置UDAF函数
 目前内置的UDAF如下：
 
 |序号 | 函数名 | 功能|
@@ -24,7 +24,7 @@ select:
 |5 | AVG | 聚合后计算平均值|
 |6 | ARBITRARY​ | 任意选择一个输入值作为结果输出|
 
-### 示例
+## 示例
 1. sum
 
 ```
