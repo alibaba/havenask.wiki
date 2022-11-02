@@ -1,7 +1,7 @@
 <a name="ZvNC4"></a>
 ## 内置UDAF列表
 
-HA3目前内置了几种常见UDAF：
+havenask目前内置了几种常见UDAF：
 
 - sum：聚合后求和
 - avg：聚合后求均值
