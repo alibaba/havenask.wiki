@@ -397,7 +397,7 @@ boolean ha_in(ARRAY<string> v, const string desc, [const string sep])
 
 - 说明
 
-类似contain的用法，判断描述内容是否存在于v字段中，可以用于[summary]()/[kv/kkv]()表查询
+类似contain的用法，判断描述内容是否存在于v字段中，可以用于[summary](https://github.com/alibaba/havenask/wiki/Summary%E6%9F%A5%E8%AF%A2)/[kv/kkv](https://github.com/alibaba/havenask/wiki/KV%E3%80%81KVV%E6%9F%A5%E8%AF%A2)表查询
 
 - 参数
 
