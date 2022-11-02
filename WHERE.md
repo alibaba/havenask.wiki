@@ -27,6 +27,6 @@ SELECT * FROM table WHERE f1 > 10 AND f2 < 5
 SELECT * FROM table WHERE id IN (5, 6, 7, 8, 9)
 ```
 ## Hint
-sql支持where使用ha3的倒排优化加速查找，如MATCHINDEX，QUERY为兼容ha3查询的语法实现，以及等值条件，如 `SELECT * FROM table WHERE f1 = 10`，当f1是建立倒排索引的等值条件场景下，能够自动优化为倒排查找。scan op会自动提取能够优化的query 条件。
+sql支持where使用havenask的倒排优化加速查找，如MATCHINDEX，QUERY为兼容havenask查询的语法实现，以及等值条件，如 `SELECT * FROM table WHERE f1 = 10`，当f1是建立倒排索引的等值条件场景下，能够自动优化为倒排查找。scan op会自动提取能够优化的query 条件。
 
 
