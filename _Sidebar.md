@@ -4,8 +4,7 @@
 * [配置问天引擎](https://github.com/alibaba/havenask/wiki/%E9%85%8D%E7%BD%AE%E9%97%AE%E5%A4%A9%E5%BC%95%E6%93%8E)
    * [离线配置](https://github.com/alibaba/havenask/wiki/%E7%A6%BB%E7%BA%BF%E9%85%8D%E7%BD%AE)
    * [在线配置](https://github.com/alibaba/havenask/wiki/%E5%9C%A8%E7%BA%BF%E9%85%8D%E7%BD%AE)
-* 数据类型
-   * [引擎内置字段类型](https://github.com/alibaba/havenask/wiki/%E5%BC%95%E6%93%8E%E5%86%85%E7%BD%AE%E5%AD%97%E6%AE%B5%E7%B1%BB%E5%9E%8B)
+* [数据类型](https://github.com/alibaba/havenask/wiki/%E5%BC%95%E6%93%8E%E5%86%85%E7%BD%AE%E5%AD%97%E6%AE%B5%E7%B1%BB%E5%9E%8B)
 * [文档格式](https://github.com/alibaba/havenask/wiki/%E6%96%87%E6%A1%A3%E6%A0%BC%E5%BC%8F)
 * [分析器](https://github.com/alibaba/havenask/wiki/%E5%88%86%E6%9E%90%E5%99%A8)
    * [单字分析器](https://github.com/alibaba/havenask/wiki/%E5%8D%95%E5%AD%97%E5%88%86%E6%9E%90%E5%99%A8)
