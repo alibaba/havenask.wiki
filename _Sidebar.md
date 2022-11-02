@@ -31,7 +31,7 @@
     * [自定义函数](https://github.com/alibaba/havenask/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%87%BD%E6%95%B0)
         * [UDF](https://github.com/alibaba/havenask/wiki/UDF)
            * [使用介绍](https://github.com/alibaba/havenask/wiki/%E4%BD%BF%E7%94%A8%E4%BB%8B%E7%BB%8D)
-        * [UDAF]()
+        * [UDAF](https://github.com/alibaba/havenask/wiki/UDAF)
            * [使用介绍]()
            * [执行机制]()
         * [TVF]()
