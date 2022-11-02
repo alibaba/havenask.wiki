@@ -9,6 +9,6 @@
 * 分析器
 * 索引
 * [SQL检索](https://github.com/alibaba/havenask/wiki/SQL)
-    * 查询(https://github.com/alibaba/havenask/wiki/%E6%9F%A5%E8%AF%A2)
+    * [查询](https://github.com/alibaba/havenask/wiki/%E6%9F%A5%E8%AF%A2)
     * 自定义函数
     * 查询结果解析
