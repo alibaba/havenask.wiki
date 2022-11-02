@@ -147,9 +147,9 @@ WHERE
 attr hint是为加速查询处理提供给op的一些辅助信息，主要用于查询的截断，批量的大小等设置，在多列的场景下比较有用。目前支持3种attribute hint
 ### SCAN_ATTR
 为scan op传递信息，目前支持三个参数：
-localLimit：scan输出多少条停止。
-batchSize：scan每批次输出条数，一般与localLimit一起使用。默认是输出全部结果，batchSize由表大小自动计算。
-nestTableJoinType：nest table的join type，可选模式为 {'inner', 'left'} 两种，默认为left join模式。
+* localLimit：scan输出多少条停止。
+* batchSize：scan每批次输出条数，一般与localLimit一起使用。默认是输出全部结果，batchSize由表大小自动计算。
+* nestTableJoinType：nest table的join type，可选模式为 {'inner', 'left'} 两种，默认为left join模式。
 ```
 SELECT /*+ SCAN_ATTR(localLimit='3',batchSize='2',nestTableJoinType='inner')*/ 
     company_id, company_name 
@@ -182,7 +182,8 @@ FROM company
 ```
 
 ### AGG_ATTR
-     为agg op传递信息，目前支持groupKeyLimit与stopExceedLimit两参数，分别是agg key的个数限制与达到限制后是否查询报错。默认key limit是20万，超过key limit查询自动报错。AGG_ATTR只允许出现在select之后。
+
+为agg op传递信息，目前支持groupKeyLimit与stopExceedLimit两参数，分别是agg key的个数限制与达到限制后是否查询报错。默认key limit是20万，超过key limit查询自动报错。AGG_ATTR只允许出现在select之后。
 
 AGG_ATTR也支持propScope参数用于表示传播范围，默认只作用于当前节点。
 
@@ -199,9 +200,9 @@ group by
 
 以下只支持 lookup join, 用于lookup join的截断。
 
-      lookupTurncateThreshold是当lookup inner join成功的key数量达到这个值后join就结束。使用的场景如下：lookup join的input有序，只需要返加top k个有inner join结果的查询。
+lookupTurncateThreshold是当lookup inner join成功的key数量达到这个值后join就结束。使用的场景如下：lookup join的input有序，只需要返加top k个有inner join结果的查询。
 
-      lookupBatchSize 每批参与lookup join的行数，默认为500。
+lookupBatchSize 每批参与lookup join的行数，默认为500。
 
 JOIN_ATTR也支持propScope参数用于表示传播范围，默认只作用于当前节点。
 
