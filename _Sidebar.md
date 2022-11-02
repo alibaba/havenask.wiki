@@ -36,5 +36,4 @@
            * [使用介绍](https://github.com/alibaba/havenask/wiki/UDAF%E4%BD%BF%E7%94%A8%E4%BB%8B%E7%BB%8D)
            * [执行机制](https://github.com/alibaba/havenask/wiki/%E6%89%A7%E8%A1%8C%E6%9C%BA%E5%88%B6)
         * [TVF](https://github.com/alibaba/havenask/wiki/TVF)
-    * 查询结果解析
-        * [查询结果解读](https://github.com/alibaba/havenask/wiki/%E6%9F%A5%E8%AF%A2%E7%BB%93%E6%9E%9C%E8%A7%A3%E6%9E%90)
+    * [查询结果解读](https://github.com/alibaba/havenask/wiki/%E6%9F%A5%E8%AF%A2%E7%BB%93%E6%9E%9C%E8%A7%A3%E6%9E%90)
