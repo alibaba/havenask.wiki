@@ -1,5 +1,5 @@
 ## 描述
-Summary查询用于兼容Ha3两阶段查询。Ha3表注册到Iquan时会额外注册一张Summary表，Summary表表名为Schema中配置的表名加上后缀（默认为_summary_，可配置），Summary查询均需要使用此表。
+Summary查询用于兼容havenask两阶段查询。havenask表注册到Iquan时会额外注册一张Summary表，Summary表表名为Schema中配置的表名加上后缀（默认为_summary_，可配置），Summary查询均需要使用此表。
 
 Summary查询时必须包含PK条件。
 
