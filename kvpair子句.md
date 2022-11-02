@@ -9,7 +9,7 @@
 
 
 | 参数名  | 取值范围 | 默认值 | 参数说明 | 
-| ------------- | ------------- |------------- |------------- |
+| ----------- | ----------- |----------- |----------- |
 |trace | DISABLE, FATAL,ERROR,WARN,INFO,DEBUG, TRACE1, TRACE2, TRACE3, SCHEDULE, NOTSET | DISABLE | 在前端输出查询过程中的相关信息|
 |formatType/format | string, json，full_json, flatbuffers | string | 返回结果类型，详情, json建议使用full_json格式，速度快建议为flatbuffers|
 |timeout | ulimit | 由sql配置决定 | query查询超时限制，单位ms|
