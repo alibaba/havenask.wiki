@@ -9,14 +9,14 @@ UDF 使用介绍
 | 函数名 | 功能简介 | 版本 |
 | --- | --- | --- |
 | [contain](#contain) | 判断字段值在给定集合内，支持单值和多值 | ALL |
-| [notcontain](#k5miJ) | 判断字段值不在给定集合内，支持单值和多值 | ALL |
-| [MATCHINDEX](#EoXPz) | 使用给定的条件查询指定字段的倒排索引 | ALL |
-| [QUERY](#gQUxc) | 使用给定的条件查询倒排索引, 原HA3 query语法 | ALL |
-| [sp_query_match](#pFQJA) | 根据sp语法描述的条件查询倒排索引 | >=3.7.5 |
-| [hashcombine](#VMScX) | 将多个int64的值合并成1个int64的值 | >=3.7.5 |
-| [rangevalue](#vu5UD) | 按范围将字段值做映射 | >=3.7.5 |
-| [sphere_distance](sphere_distance) | 计算经纬度距离 | >=3.7.5 |
-| [ha_in](#NNN5S) | 判断字段值在给定集合内 | >=3.7.5 |
+| [notcontain](#notcontain) | 判断字段值不在给定集合内，支持单值和多值 | ALL |
+| [MATCHINDEX](#MATCHINDEX) | 使用给定的条件查询指定字段的倒排索引 | ALL |
+| [QUERY](#QUERY) | 使用给定的条件查询倒排索引, 原HA3 query语法 | ALL |
+| [sp_query_match](#sp_query_match) | 根据sp语法描述的条件查询倒排索引 | >=3.7.5 |
+| [hashcombine](#hashcombine) | 将多个int64的值合并成1个int64的值 | >=3.7.5 |
+| [rangevalue](#rangevalue) | 按范围将字段值做映射 | >=3.7.5 |
+| [sphere_distance](#sphere_distance) | 计算经纬度距离 | >=3.7.5 |
+| [ha_in](#ha_in) | 判断字段值在给定集合内 | >=3.7.5 |
 
 
 <a name="CAGWf"></a>
