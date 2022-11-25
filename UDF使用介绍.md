@@ -17,7 +17,6 @@ UDF 使用介绍
 | [rangevalue](#vu5UD) | 按范围将字段值做映射 | >=3.7.5 |
 | [sphere_distance](sphere_distance) | 计算经纬度距离 | >=3.7.5 |
 | [ha_in](#NNN5S) | 判断字段值在给定集合内 | >=3.7.5 |
-| [index](#pU3C1) | 对多值字段按给定下标取值 | ALL, 需要配置 |
 
 
 <a name="CAGWf"></a>
@@ -399,114 +398,6 @@ USE_TIME: 32.141ms, ROW_COUNT: 2
                 577150359640 |
 ```
 
-#### index
-
-- 原型
-```
-int8 index(ARRAY<int8> mv, const int64 idx, [const int8 def])
-uint8 index(ARRAY<uint8> mv, const int64 idx, [const uint8 def])
-int16 index(ARRAY<int16> mv, const int64 idx, [const int16 def])
-uint16 index(ARRAY<uint16> mv, const int64 idx, [const uint16 def])
-int32 index(ARRAY<int32> mv, const int64 idx, [const int32 def])
-uint32 index(ARRAY<uint32> mv, const int64 idx, [const uint32 def])
-int64 index(ARRAY<int64> mv, const int64 idx, [const int64 def])
-uint64 index(ARRAY<uint64> mv, const int64 idx, [const uint64 def])
-float index(ARRAY<float> mv, const int64 idx, [const float def])
-string index(ARRAY<string> mv, const int64 idx, [const string def])
-```
-
-- 说明
-
-从多值字段中按给定下标返回对应单值，可指定下标超出范围时返回的默认值
-
-- 参数
-
-参数mv: 字段名，多值数值或多值string类型<br />参数idx: 常量int64，指定返回的下标<br />参数def: 可选项，常量，类型需与mv的单值类型一致，指定下标溢出时的返回值。若无此项，对于数值类型默认为0，string类型默认为空字符串
-
-- 返回值
-
-下标合法时返回mv[idx]，溢出时返回def
-
-- 示例
-```sql
-对于拥有字段prices的3个doc，原始内容如下:
-doc1: prices=1.0 2.0 3.0
-doc2: prices=100.0
-doc3: prices=1000.0 2000.0
-
-不指定默认值，执行
-
-select index(prices, 2) as price_2 from phone
-
-USE_TIME: 32.141ms, ROW_COUNT: 2
-
-------------------------------- TABLE INFO ---------------------------
-                  price_2(double) |
-                         2.0      |
-                         0.0      |
-                         2000.0   |
-                
-
-指定默认值，执行
-
-select index(prices, 2， -1.0) as price_2 from phone
-
-USE_TIME: 32.141ms, ROW_COUNT: 2
-
-------------------------------- TABLE INFO ---------------------------
-                  price_2(double) |
-                         2.0      |
-                        -1.0      |
-                         2000.0   |
-```
-<a name="LIC3Z"></a>
-#### array_slice
-
-- 原型
-```
-ARRAY<int8> index(ARRAY<int8> mv, const int64 begin, const int64 length)
-ARRAY<uint8> index(ARRAY<uint8> mv, const int64 begin, const int64 length)
-ARRAY<int16> index(ARRAY<int16> mv, const int64 begin, const int64 length)
-ARRAY<uint16> index(ARRAY<uint16> mv, const int64 begin, const int64 length)
-ARRAY<int32> index(ARRAY<int32> mv, const int64 begin, const int64 length)
-ARRAY<uint32> index(ARRAY<uint32> mv, const int64 begin, const int64 length)
-ARRAY<int64> index(ARRAY<int64> mv, const int64 begin, const int64 length)
-ARRAY<uint64> index(ARRAY<uint64> mv, const int64 begin, const int64 length)
-ARRAY<float> index(ARRAY<float> mv, const int64 begin, const int64 length)
-ARRAY<double> index(ARRAY<double> mv, const int64 begin, const int64 length)
-ARRAY<string> index(ARRAY<string> mv, const int64 begin, const int64 length)
-```
-
-- 说明
-
-从多值字段中按给定下标的起点及个数返回其子集
-
-- 参数
-
-参数mv: 字段名，多值数值或多值string类型<br />参数begin: 常量int64，指定返回的下标起点<br />参数length: 常量int64，指定从begin起取值的个数
-
-- 返回值
-
-返回mv从begin到begin+length-1的值，会根据mv的实际情况作截断
-
-- 示例
-```sql
-对于拥有字段prices的3个doc，原始内容如下:
-doc1: prices=1.0 2.0 3.0
-doc2: prices=100.0
-doc3: prices=1000.0 2000.0
-
-
-select array_slice(prices, 1, 2) as price_2 from phone
-
-USE_TIME: 32.141ms, ROW_COUNT: 2
-
-------------------------------- TABLE INFO ---------------------------
-            price_2(multi_double) |
-                     2.0 3.0      |
-                                  |
-                     2000.0       |
-```
 
 <a name="uu7k2"></a>
 ## 附录：
