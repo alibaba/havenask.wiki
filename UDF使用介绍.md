@@ -8,7 +8,7 @@ UDF 使用介绍
 #### 复杂类型函数
 | 函数名 | 功能简介 | 版本 |
 | --- | --- | --- |
-| [contain](#3mK2Q) | 判断字段值在给定集合内，支持单值和多值 | ALL |
+| [contain](#contain) | 判断字段值在给定集合内，支持单值和多值 | ALL |
 | [notcontain](#k5miJ) | 判断字段值不在给定集合内，支持单值和多值 | ALL |
 | [MATCHINDEX](#EoXPz) | 使用给定的条件查询指定字段的倒排索引 | ALL |
 | [QUERY](#gQUxc) | 使用给定的条件查询倒排索引, 原HA3 query语法 | ALL |
