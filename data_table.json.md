@@ -80,7 +80,7 @@
 }
 ```
 * processor_thread_num：数据处理的线程数，cpu资源充足的情况下，线程数越多数据处理越快。
-* processor_queue_size：数据处理队列大小，新读取的数据会先被访问队列中等待处理，队列满时不会读取新数据。
+* processor_queue_size：数据处理队列大小，新读取的数据会在访问队列中等待被处理，队列满时不会读取新数据。
 
 ## processor_rule_config
 ```
