@@ -71,7 +71,7 @@ offline_index_options的配置分为build_config， merge_config 和 customized_
     - build_total_memory :  build索引时所使用的总内存。单位是M。默认是 6GB。build_total_memory支持通过环境变量"BUILD_TOTAL_MEM"赋值，优先级顺序为：用户配置>环境变量>本身默认值
     - max_doc_count :  build索引时doc数超过该限制时，会触发Dump, 本身默认值为max_uint32.
     - keep_version_count: build 索引后，保留下来的版本个数。主要针对增量 build 的离线版本和实时 build 的本地实时版本个数进行控制，多余的版本会被删掉。默认是2。
-    - enable_package_file: 是否启用pakcage file 功能。如果启用，索引的每个segment会被打包为一个package文件。该功能用于减小对HDFS的压力。
+    - enable_package_file: 是否启用package file 功能。如果启用，索引的每个segment会被打包为一个package文件。该功能用于减小对HDFS的压力。
     - hash_map_init_size: 指定构建倒排时使用的hash_map的初始大小
     - dump_thread_count: dump 索引使用的线程个数
     - speedup_primary_key_reader: 是否启用主键读取加速
