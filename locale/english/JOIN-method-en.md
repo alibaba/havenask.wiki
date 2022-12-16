@@ -60,7 +60,7 @@ ON
 
 
 
-* <strong></strong>The default join method that the system uses in optimization plans may not be a hash join method. You can use a hint to specify hash join as the default join method. For more information, see [Hints](https://github.com/alibaba/havenask/wiki/Hint#hint-en).
+* <strong></strong>The default join method that the system uses in optimization plans may not be a hash join method. You can use a hint to specify hash join as the default join method. For more information, see [Hints](https://github.com/alibaba/havenask/wiki/Hint-en).
 
 * <strong></strong>If a table that you specify for a join operation is a key-value table, Pkey-Skey-value table, or summary table, specify an equivalent condition based on the primary key field of the table as a query condition to query data from the table. For more information, see [Query data from a key-value table or Pkey-Skey-value table](https://github.com/alibaba/havenask/wiki/KV-Query-en)。
 
@@ -104,7 +104,7 @@ ON
 
 * <strong></strong>You can create indexes based on specific fields that you specify in the equivalent condition.
 
-* <strong></strong>The default join method that the system uses in optimization plans may not be a lookup join method. You can use a hint to specify lookup join as the default join method. For more information, see [Hints](https://github.com/alibaba/havenask/wiki/Hint#hint-en](ttps://github.com/alibaba/havenask/wiki/Hint#hint-en)).
+* <strong></strong>The default join method that the system uses in optimization plans may not be a lookup join method. You can use a hint to specify lookup join as the default join method. For more information, see [Hints](https://github.com/alibaba/havenask/wiki/Hint-en).
 
 * <strong></strong>If a table that you specify for a join operation is a key-value table, Pkey-Skey-value table, or summary table,
 
