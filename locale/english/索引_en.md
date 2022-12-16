@@ -2,6 +2,6 @@
 
 * [Inverted indexes](https://github.com/alibaba/havenask/wiki/%E5%80%92%E6%8E%92%E7%B4%A2%E5%BC%95_en)
 
-* [Forward indexes](https://github.com/alibaba/havenask/wiki/%E6%AD%A3%E6%8E%92%E7%B4%A2%E5%BC%95_en)
+* [Attribute indexes](https://github.com/alibaba/havenask/wiki/%E6%AD%A3%E6%8E%92%E7%B4%A2%E5%BC%95_en)
 
 * [Summary indexes](https://github.com/alibaba/havenask/wiki/%E6%91%98%E8%A6%81%E7%B4%A2%E5%BC%95_en)

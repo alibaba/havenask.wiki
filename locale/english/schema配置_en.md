@@ -156,7 +156,7 @@ Field description:
 
 
 
-(4) attributes: specifies the fields on which forward indexes are created.
+(4) attributes: specifies the fields on which attribute indexes are created.
 
 
 

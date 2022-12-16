@@ -14,21 +14,21 @@ Inverted indexes are used for retrievals to help users identify the documents th
 
 
 
-## Forward indexes
+## Attribute indexes
 
-Forward indexes store mappings from document IDs to fields in the following format:
+Attribute indexes store mappings from document IDs to fields in the following format:
 
 `DocID-->(term1,term2,...termn)`
 
 
 
-Forward indexes include single-value attributes and multi-value attributes. A single-value attribute that excludes the STRING type has a fixed length. This improves query performance. You can update the data of a single-value attribute. A multi-value attribute is a field that contains an indefinite number of data values. The length of a multi-value attribute is not fixed. This negatively affects query performance. You cannot update the data of a multi-value index.
+Attribute indexes include single-value attributes and multi-value attributes. A single-value attribute that excludes the STRING type has a fixed length. This improves query performance. You can update the data of a single-value attribute. A multi-value attribute is a field that contains an indefinite number of data values. The length of a multi-value attribute is not fixed. This negatively affects query performance. You cannot update the data of a multi-value index.
 
 After a document is retrieved, you can use a forward index to query the attributes of the document based on the document ID for statistics collection, sorting, and filtering.
 
-In Havenask, the following data types are supported for the fields in single-value forward indexes: INT8, UINT8, INT16, UINT16, INTEGER, UINT32, INT64, UINT64, FLOAT, DOUBLE, and STRING.
+In Havenask, the following data types are supported for the fields in single-value attribute indexes: INT8, UINT8, INT16, UINT16, INTEGER, UINT32, INT64, UINT64, FLOAT, DOUBLE, and STRING.
 
-A multi-value forward index can be regarded as a single-value forward index that is created based on a field that contains an indefinite number of values. Therefore, multi-value forward indexes support the same data types as single-value forward indexes.
+A multi-value forward index can be regarded as a single-value forward index that is created based on a field that contains an indefinite number of values. Therefore, multi-value attribute indexes support the same data types as single-value attribute indexes.
 
 
 

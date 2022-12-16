@@ -2,7 +2,7 @@
 
 
 
-Data type | Description | Support for multiple values | Used for forward indexes | Used for summary indexes | Used for inverted indexes
+Data type | Description | Support for multiple values | Used for attribute indexes | Used for summary indexes | Used for inverted indexes
 
 -- | -- | -- | -- | -- | --
 

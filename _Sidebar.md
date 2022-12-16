@@ -1,4 +1,4 @@
-| [中文](https://github.com/alibaba/havenask/wiki) | [English](https://github.com/alibaba/havenask/wiki/QuickStart) |
+| [中文](https://github.com/alibaba/havenask/wiki) | [English](https://github.com/alibaba/havenask/wiki/Home_en) |
 | --- | --- | 
 
 

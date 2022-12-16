@@ -4,7 +4,7 @@
 
 A forward index is an index that stores the values of a specific field (attribute) in a document and is used for filtering, counting, sorting, or scoring. The forward index is also known as an attribute index or a profile index. “Forward” indicates the mapping from documents to fields in the documents.
 
-## Attribute types of forward indexes
+## Attribute types of attribute indexes
 
 
 
