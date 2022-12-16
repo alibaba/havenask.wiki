@@ -3,43 +3,24 @@
 
 
 Data type | Description | Support for multiple values | Used for attribute indexes | Used for summary indexes | Used for inverted indexes
-
 -- | -- | -- | -- | -- | --
-
 TEXT | Stores text data. | No | No | Yes | Yes
-
 STRING | Stores string data. | Yes | Yes | Yes | Yes
-
 INT8 | Stores 8-bit signed integers. | Yes | Yes | Yes | Yes
-
 UINT8 | Stores the 8-bit unsigned integers. | Yes | Yes | Yes | Yes
-
 INT16 | Stores the 16-bit signed integers. | Yes | Yes | Yes | Yes
-
 UINT16 | Stores the 16-bit unsigned integers. | Yes | Yes | Yes | Yes
-
 INTEGER | Stores the 32-bit signed integers. | Yes | Yes | Yes | Yes
-
 UINT32 | Stores the 32-bit unsigned integers. | Yes | Yes | Yes | Yes
-
 INT64 | Stores the 64-bit signed integers. | Yes | Yes | Yes | Yes
-
 UINT64 | Stores the 64-bit unsigned integers. | Yes | Yes | Yes | Yes
-
 FLOAT | Stores the single-precision 32-bit floating points. | Yes | Yes | Yes | No
-
 DOUBLE | Stores the double-precision 64-bit floating points. | Yes | Yes | Yes | No
-
 LOCATION | Stores the longitude and latitude of a point. | Yes | Yes | Yes | Yes
-
 LINE | Stores the latitude and longitude of the points that form a polyline. The first value represents the number of points on the polyline. | Yes | Yes | Yes | Yes | Yes
-
 POLYGON | Stores the longitude and latitude of the points that form a polygon. The value is a combination of multiple polylines. For each polyline, the first value represents the number of points on the polyline. | Yes | Yes | Yes | Yes | Yes
-
 DATE | Stores date values. | No | No | Yes | Yes
-
 TIME | Stores time values. | No | No | Yes | Yes
-
 TIMESTMP | Stores timestamps.Format: {DATE} {TIME} [TIMEZONE (optional)] | No | No | Yes | Yes
 
 
