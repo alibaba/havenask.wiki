@@ -16,7 +16,7 @@ The following formats of query results are supported: `string`, `json`, `full_js
 
 ### Specify the format of the query results in the kvpair clause of the query
 
-In the `kvpair` clause of the query, specify the format of the query results by using `formatType:json` or `formatType:string`. For more information about how to use the `kvpair` clauses, see [kvpair clauses](https://github.com/alibaba/havenask/wiki/kvpair-clauses_en).
+In the `kvpair` clause of the query, specify the format of the query results by using `formatType:json` or `formatType:string`. For more information about how to use the `kvpair` clauses, see [kvpair clauses](https://github.com/alibaba/havenask/wiki/kvpair-clauses-en).
 
 ```
 

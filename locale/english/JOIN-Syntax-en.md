@@ -100,7 +100,7 @@ ON
 
 ## Additional considerations:
 
-1. When you join two partition tables, you must ensure that the fields you want to join contain hash fields. This way, the JOIN operation can be executed on Searcher. You can disable this check. For more information, see [kvpair clause](https://github.com/alibaba/havenask/wiki/kvpair-clauses_en).
+1. When you join two partition tables, you must ensure that the fields you want to join contain hash fields. This way, the JOIN operation can be executed on Searcher. You can disable this check. For more information, see [kvpair clause](https://github.com/alibaba/havenask/wiki/kvpair-clauses-en).
 
 2. When you join a partition table and a broadcast table or two broadcast tables, you can specify the join field of any data type.
 

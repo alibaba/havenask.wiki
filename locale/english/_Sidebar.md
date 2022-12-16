@@ -37,4 +37,4 @@
          * [Introduction](https://github.com/alibaba/havenask/wiki/UDAF-Introduction-en)
          * [Implementation mechanisms](https://github.com/alibaba/havenask/wiki/Implementation-mechanisms-en)
       * [TVF](https://github.com/alibaba/havenask/wiki/TVF-en)
-   * [Query Results](https://github.com/alibaba/havenask/wiki/Query-Results)
+   * [Query Results](https://github.com/alibaba/havenask/wiki/Query-Results-en)

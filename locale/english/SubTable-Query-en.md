@@ -88,7 +88,7 @@ If a WHERE clause contains fields of child table and the child table record that
 
 
 
-If a WHERE clause does not contain the fields of child table, a left join operation is performed on primary table records and child table records in the query result by default. You can use a hint to change the join method. For more information, see [Hint](https://github.com/alibaba/havenask/wiki/Hint_en).
+If a WHERE clause does not contain the fields of child table, a left join operation is performed on primary table records and child table records in the query result by default. You can use a hint to change the join method. For more information, see [Hint](https://github.com/alibaba/havenask/wiki/Hint-en).
 
 
 

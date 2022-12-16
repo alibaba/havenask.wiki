@@ -38,4 +38,4 @@
 
 
 
-* [Common Table Expresssion](https://github.com/alibaba/havenask/wiki/Common-Table-Expresssion%E7%AE%80%E4%BB%8B-en)
+* [Common Table Expresssion](https://github.com/alibaba/havenask/wiki/Common-Table-Expresssion-en)

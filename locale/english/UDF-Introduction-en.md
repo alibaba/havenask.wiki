@@ -496,7 +496,7 @@ SELECT nid, price, brand, size FROM phone
 
 
 
-Parameter 2 of the QUERY UDF is parsed by the query syntax parser of Havenask V3. For more information about the Havenask V3 query syntax, see [query clause](https://github.com/alibaba/havenask/wiki/query-clauses_en) . When you set parameter 2 to a constant string, remove the single quotation marks before and after when you use Havenask V3 for queries. For example, QUERY(title, 'Huawei OPPO ') is equivalent to query=Huawei OPPO by using Havenask V3. If you want to enclose quotation marks in the query description, for example, query='Huawei Mobile Phone' AND 'OPPO Mobile Phone' using Havenask V3, the equivalent form in QUERY UDF is QUERY(title, '''Huawei Mobile Phone" AND ''OPPO Mobile Phone"').
+Parameter 2 of the QUERY UDF is parsed by the query syntax parser of Havenask V3. For more information about the Havenask V3 query syntax, see [query clause](https://github.com/alibaba/havenask/wiki/query-clauses-en) . When you set parameter 2 to a constant string, remove the single quotation marks before and after when you use Havenask V3 for queries. For example, QUERY(title, 'Huawei OPPO ') is equivalent to query=Huawei OPPO by using Havenask V3. If you want to enclose quotation marks in the query description, for example, query='Huawei Mobile Phone' AND 'OPPO Mobile Phone' using Havenask V3, the equivalent form in QUERY UDF is QUERY(title, '''Huawei Mobile Phone" AND ''OPPO Mobile Phone"').
 
 
 
@@ -750,7 +750,7 @@ boolean ha_in(ARRAY<string> v, const string desc, [const string sep])
 
 
 
-You can use this function in a similar manner as the contain function. You can use this function to determine whether a value in a field is included in a specified value set. You can use this function to query data from a summary table, a key-value table, or a Pkey-Skey-value table. For more information, see [Query data from a summary table](https://github.com/alibaba/havenask/wiki/Summary%E6%9F%A5%E8%AF%A2_en) and [Query data from a key-value table or a Pkey-Skey-value table](https://github.com/alibaba/havenask/wiki/KV%E3%80%81KVV%E6%9F%A5%E8%AF%A2).
+You can use this function in a similar manner as the contain function. You can use this function to determine whether a value in a field is included in a specified value set. You can use this function to query data from a summary table, a key-value table, or a Pkey-Skey-value table. For more information, see [Query data from a summary table](https://github.com/alibaba/havenask/wiki/Summary-Query-en) and [Query data from a key-value table or a Pkey-Skey-value table](https://github.com/alibaba/havenask/wiki/KV-Query-en).
 
 
 

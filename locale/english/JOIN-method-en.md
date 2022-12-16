@@ -26,7 +26,7 @@ ON
 
 * <strong></strong>The data will expand, resulting in poor performance.
 
-* <strong></strong> If a table that you specify for a join operation is a key-value table, Pkey-Skey-value table, or summary table, specify an equivalent condition based on the primary key field of the table as a query condition to query data from the table. For more information, see [Usage restrictions](https://github.com/alibaba/havenask/wiki/KV%E3%80%81KVV%E6%9F%A5%E8%AF%A2#3-%E4%BD%BF%E7%94%A8%E9%99%90%E5%88%B6_en).
+* <strong></strong> If a table that you specify for a join operation is a key-value table, Pkey-Skey-value table, or summary table, specify an equivalent condition based on the primary key field of the table as a query condition to query data from the table. For more information, see [Usage restrictions](https://github.com/alibaba/havenask/wiki/KV%E3%80%81KVV%E6%9F%A5%E8%AF%A2#3-%E4%BD%BF%E7%94%A8%E9%99%90%E5%88%B6-en).
 
 
 
@@ -60,9 +60,9 @@ ON
 
 
 
-* <strong></strong>The default join method that the system uses in optimization plans may not be a hash join method. You can use a hint to specify hash join as the default join method. For more information, see [Hints](https://github.com/alibaba/havenask/wiki/Hint#%E5%86%85%E7%BD%AEhint_en).
+* <strong></strong>The default join method that the system uses in optimization plans may not be a hash join method. You can use a hint to specify hash join as the default join method. For more information, see [Hints](https://github.com/alibaba/havenask/wiki/Hint#%E5%86%85%E7%BD%AEhint-en).
 
-* <strong></strong>If a table that you specify for a join operation is a key-value table, Pkey-Skey-value table, or summary table, specify an equivalent condition based on the primary key field of the table as a query condition to query data from the table. For more information, see [Query data from a key-value table or Pkey-Skey-value table](https://github.com/alibaba/havenask/wiki/KV%E3%80%81KVV%E6%9F%A5%E8%AF%A2#3-%E4%BD%BF%E7%94%A8%E9%99%90%E5%88%B6_en)。
+* <strong></strong>If a table that you specify for a join operation is a key-value table, Pkey-Skey-value table, or summary table, specify an equivalent condition based on the primary key field of the table as a query condition to query data from the table. For more information, see [Query data from a key-value table or Pkey-Skey-value table](https://github.com/alibaba/havenask/wiki/KV%E3%80%81KVV%E6%9F%A5%E8%AF%A2#3-%E4%BD%BF%E7%94%A8%E9%99%90%E5%88%B6-en)。
 
 
 
@@ -104,10 +104,10 @@ ON
 
 * <strong></strong>You can create indexes based on specific fields that you specify in the equivalent condition.
 
-* <strong></strong>The default join method that the system uses in optimization plans may not be a lookup join method. You can use a hint to specify lookup join as the default join method. For more information, see [Hints](https://github.com/alibaba/havenask/wiki/Hint#%E5%86%85%E7%BD%AEhint_en).
+* <strong></strong>The default join method that the system uses in optimization plans may not be a lookup join method. You can use a hint to specify lookup join as the default join method. For more information, see [Hints](https://github.com/alibaba/havenask/wiki/Hint#%E5%86%85%E7%BD%AEhint-en).
 
 * <strong></strong>If a table that you specify for a join operation is a key-value table, Pkey-Skey-value table, or summary table,
 
-   * you must specify an equivalent condition based on the primary key field of the table as a query condition to query data from the table. For more information, see [Usage restrictions](https://github.com/alibaba/havenask/wiki/KV%E3%80%81KVV%E6%9F%A5%E8%AF%A2#3-%E4%BD%BF%E7%94%A8%E9%99%90%E5%88%B6_en).
+   * you must specify an equivalent condition based on the primary key field of the table as a query condition to query data from the table. For more information, see [Usage restrictions](https://github.com/alibaba/havenask/wiki/KV%E3%80%81KVV%E6%9F%A5%E8%AF%A2#3-%E4%BD%BF%E7%94%A8%E9%99%90%E5%88%B6-en).
 
    * You can also include the primary key field of the table in the equivalent condition based on which you want the system to perform the join operation.
