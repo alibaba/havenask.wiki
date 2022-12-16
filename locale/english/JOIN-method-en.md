@@ -26,7 +26,7 @@ ON
 
 * <strong></strong>The data will expand, resulting in poor performance.
 
-* <strong></strong> If a table that you specify for a join operation is a key-value table, Pkey-Skey-value table, or summary table, specify an equivalent condition based on the primary key field of the table as a query condition to query data from the table. For more information, see [Usage restrictions](https://github.com/alibaba/havenask/wiki/KV-Query-en#3. Limits).
+* <strong></strong> If a table that you specify for a join operation is a key-value table, Pkey-Skey-value table, or summary table, specify an equivalent condition based on the primary key field of the table as a query condition to query data from the table. For more information, see [Usage restrictions](https://github.com/alibaba/havenask/wiki/KV-Query-en#3-limits).
 
 
 
@@ -108,6 +108,6 @@ ON
 
 * <strong></strong>If a table that you specify for a join operation is a key-value table, Pkey-Skey-value table, or summary table,
 
-   * you must specify an equivalent condition based on the primary key field of the table as a query condition to query data from the table. For more information, see [Usage restrictions](https://github.com/alibaba/havenask/wiki/KV-Query-en#3. Limits).
+   * you must specify an equivalent condition based on the primary key field of the table as a query condition to query data from the table. For more information, see [Usage restrictions](https://github.com/alibaba/havenask/wiki/KV-Query-en#3-limits).
 
    * You can also include the primary key field of the table in the equivalent condition based on which you want the system to perform the join operation.
