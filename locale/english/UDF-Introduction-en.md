@@ -15,27 +15,16 @@ Introduction to UDFs
 #### Complex type functions
 
 | Function | Feature | Version |
-
 | --- | --- | --- |
-
 | [contain](#3mK2Q) | Determines that the field value is within a given set. A single value or multiple values are supported. | ALL |
-
 | [notcontain](#k5miJ) | Determines that the field value is not within the given set. A single value or multiple values are supported. | ALL |
-
 | [MATCHINDEX](#EoXPz) | Returns inverted indexes of the specified field based on the specified conditions. | ALL |
-
 | [QUERY](#gQUxc) | Returns inverted indexes based on the specified conditions. The syntax of this function is the same as the syntax of the query clause supported by Havenask V3. | ALL |
-
 | [sp_query_match](#pFQJA) | Returns the inverted indexes that match the conditions that you specified by using the sp syntax. | >=3.7.5 |
-
 | [hashcombine](#VMScX) | Merges values in multiple fields of the INT64 type into one value of the INT64 type. | >=3.7.5 |
-
 | [rangevalue](#vu5UD) | Converts values in the specified ranges in a field to values of the specified data type. | >=3.7.5 |
-
 | [sphere_distance](sphere_distance) | Calculates a distance value based on the specified longitude and latitude. | >=3.7.5 |
-
 | [ha_in](#NNN5S) | Determines that the field value is within a given set. | >=3.7.5 |
-
 | [index](#pU3C1) | Returns the value for multi-value fields by given subscript. | ALL, required |
 
 
