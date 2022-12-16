@@ -1097,9 +1097,6 @@ Specifies the logical relationship between the terms that are returned after the
 #### Complex type functions
 
 | Function | Feature | Version |
-
 | --- | --- | --- |
-
 | type cast | Converts values from one data type to another data type. | ALL |
-
 |  |  |  |

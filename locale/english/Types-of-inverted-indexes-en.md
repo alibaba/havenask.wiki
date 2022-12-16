@@ -13,9 +13,7 @@ You can use truncation and bitmaps and tfbitmaps of high-frequency words to impr
 
 
 | Item | df | ttf | tf | fieldmap | section information | position | positionpayload | docpayload | termpayload |
-
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-
 | Item support | Supported | Optional | Optional | Not supported | Optional | Optional | Optional | Optional | Optional |
 
 

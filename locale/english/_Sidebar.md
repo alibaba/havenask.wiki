@@ -12,7 +12,7 @@
 * [Analyzers](https://github.com/alibaba/havenask/wiki/Analyzer-en)
    * [Single character analyzer for Chinese](https://github.com/alibaba/havenask/wiki/Single-character-analyzer-for-Chinese-en)
    * [Simple analyzer](https://github.com/alibaba/havenask/wiki/Simple-analyzer-en)
-* [Indexes](https://github.com/alibaba/havenask/wiki/Indexesen)
+* [Indexes](https://github.com/alibaba/havenask/wiki/Indexes-en)
    * [Introduction to indexes](https://github.com/alibaba/havenask/wiki/Introduction-to-indexes-en)
    * [Inverted indexes](https://github.com/alibaba/havenask/wiki/Inverted-indexes-en)
       * [Introduction to inverted indexes](https://github.com/alibaba/havenask/wiki/Introduction-to-inverted-indexes-en)
