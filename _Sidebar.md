@@ -1,3 +1,7 @@
+| [中文](https://github.com/alibaba/havenask/wiki) | [English](https://github.com/alibaba/havenask/wiki/QuickStart) |
+| --- | --- | 
+
+
 * [快速开始](https://github.com/alibaba/havenask/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
 * [常见问题](https://github.com/alibaba/havenask/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 * [配置havenask引擎](https://github.com/alibaba/havenask/wiki/%E9%85%8D%E7%BD%AE%E9%97%AE%E5%A4%A9%E5%BC%95%E6%93%8E)
