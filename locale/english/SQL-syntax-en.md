@@ -1,4 +1,4 @@
-* [Data types](https://github.com/alibaba/havenask/wiki/Data-types-en)
+* [Data types](https://github.com/alibaba/havenask/wiki/SQL-Data-types-en)
 
 * [Query syntax](https://github.com/alibaba/havenask/wiki/Query-Statements-en)
 
