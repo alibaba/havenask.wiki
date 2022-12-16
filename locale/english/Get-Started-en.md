@@ -1,8 +1,8 @@
 Images in the following section are hosted on Docker Hub. If the connection to Docker Hub is unstable, you can try to download the images from Alibaba Cloud Container Registry.
 
-* Runtime images: registry.cn-hangzhou.aliyuncs.com/havenask/ha3_runtime:0.1
+* Runtime images: registry.cn-hangzhou.aliyuncs.com/havenask/ha3_runtime:0.2.2
 
-* Development images: registry.cn-hangzhou.aliyuncs.com/havenask/ha3_dev:0.1
+* Development images: registry.cn-hangzhou.aliyuncs.com/havenask/ha3_dev:0.2.2
 
 
 
@@ -24,9 +24,9 @@ git clone git@github.com:alibaba/havenask.git
 
 cd havenask/docker
 
-docker pull havenask/ha3_runtime:0.1
+docker pull havenask/ha3_runtime:0.2.2
 
-./create_container.sh <CONTAINER_NAME> havenask/ha3_runtime:0.1
+./create_container.sh <CONTAINER_NAME> havenask/ha3_runtime:0.2.2
 
 ```
 
@@ -66,7 +66,7 @@ After you start the runtime container, build the index of the test data and quer
 
 ```
 
-docker pull havenask/ha3_dev:0.1
+docker pull havenask/ha3_dev:0.2.2
 
 ```
 
@@ -90,11 +90,11 @@ cd ~/havenask/docker
 
 ## Run the following command in Linux:
 
-./create_container.sh <DOCKER_NAME> havenask/ha3_dev:0.1
+./create_container.sh <DOCKER_NAME> havenask/ha3_dev:0.2.2
 
 ## Run the following command in MacOS:
 
-./create_container_mac.sh <DOCKER_NAME> havenask/ha3_dev:0.1
+./create_container_mac.sh <DOCKER_NAME> havenask/ha3_dev:0.2.2
 
 ```
 
