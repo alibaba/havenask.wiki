@@ -176,6 +176,6 @@ Field description:
 
 # Others
 
-- For more information about the data types of the fields supported by the schema, see [Built-in field types of Havenask](https://github.com/alibaba/havenask/wiki/%E5%BC%95%E6%93%8E%E5%86%85%E7%BD%AE%E5%AD%97%E6%AE%B5%E7%B1%BB%E5%9E%8B_en).
+- For more information about the data types of the fields supported by the schema, see [Built-in field types of Havenask](https://github.com/alibaba/havenask/wiki/Data-Types_en).
 
 - For more information about index types, see [Indexes](https://github.com/alibaba/havenask/wiki/%E7%B4%A2%E5%BC%95_en).

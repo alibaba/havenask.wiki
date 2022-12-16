@@ -30,7 +30,7 @@
 
 
 
-* [Dynamic parameters](https://github.com/alibaba/havenask/wiki/%E5%8A%A8%E6%80%81%E5%8F%82%E6%95%B0_en)
+* [Dynamic parameters](https://github.com/alibaba/havenask/wiki/Dynamic-Parameter-en)
 
 
 

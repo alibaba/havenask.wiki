@@ -38,6 +38,6 @@ The plugins directory is optional. This directory stores custom plug-ins used wh
 
 # analyzer.json
 
-analyzer.json is an analyzer configuration file that specifies all analyzers available for the engine. For more information about the format, see [Configure the analyzer](https://github.com/alibaba/havenask/wiki/%E5%88%86%E8%AF%8D%E5%99%A8%E9%85%8D%E7%BD%AE_en).
+analyzer.json is an analyzer configuration file that specifies all analyzers available for the engine. For more information about the format, see [Configure the analyzer](https://github.com/alibaba/havenask/wiki/Tokenizer-Config-en).
 
 
