@@ -2,7 +2,7 @@
 * Jieba分析器（jieba_analyzer）基于开源的jieba分词器实现
 ```
 原始内容：他来到了网易杭研大厦
-单字分析器：他/来到/了/网易/杭研/大厦
+jieba分析器：他/来到/了/网易/杭研/大厦
 ```
 
 * 例子可参考https://github.com/alibaba/havenask/tree/main/example
