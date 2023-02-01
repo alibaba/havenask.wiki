@@ -13,6 +13,7 @@
 * [分析器](https://github.com/alibaba/havenask/wiki/%E5%88%86%E6%9E%90%E5%99%A8)
    * [单字分析器](https://github.com/alibaba/havenask/wiki/%E5%8D%95%E5%AD%97%E5%88%86%E6%9E%90%E5%99%A8)
    * [简单分析器](https://github.com/alibaba/havenask/wiki/%E7%AE%80%E5%8D%95%E5%88%86%E6%9E%90%E5%99%A8)
+   * [jieba分析器](https://github.com/alibaba/havenask/wiki/Jieba%E5%88%86%E6%9E%90%E5%99%A8)
 * [索引](https://github.com/alibaba/havenask/wiki/%E7%B4%A2%E5%BC%95)
    * [索引介绍](https://github.com/alibaba/havenask/wiki/%E7%B4%A2%E5%BC%95%E7%AE%80%E4%BB%8B)
    * [倒排索引](https://github.com/alibaba/havenask/wiki/%E5%80%92%E6%8E%92%E7%B4%A2%E5%BC%95)
