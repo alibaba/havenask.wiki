@@ -12,6 +12,6 @@ Havenask delivers the following benefits:
 
 * <strong>Supported SQL queries</strong>: offers a more user-friendly query experience.
 
-* </strong>Rich plug-ins <strong>: supports various business plug-ins, which makes the engine highly scalable.
+* <strong>Rich plug-ins </strong>: supports various business plug-ins, which makes the engine highly scalable.
 
 * <strong>Supported graphical development</strong>: allows you to iterate algorithms in minutes. In addition, a wide range of customization capabilities are available with excellent performance delivered for next-generation intelligent search.
