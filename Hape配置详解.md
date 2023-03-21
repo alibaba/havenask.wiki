@@ -1,7 +1,7 @@
 ## 介绍
 以下是执行hape的init子命令后生成的hape配置文件，用户可以在生成文件的基础上调整
 ## 全局配置 global.conf
-* 路径：conf/generated/<domain-name>/global.conf
+* 路径：conf/generated/\<domain-name\>/global.conf
 * 一般无需修改，hape全局使用的参数
 * 参数含义：
     * hape-admin
@@ -40,7 +40,7 @@ type = local
 ```
 
 ## 宿主机初始化配置  host_init.json
-* 路径：conf/generated/<domain-name>/host/host_init.json
+* 路径：conf/generated/\<domain-name\>/host/host_init.json
 * 一般无需修改，hape在初始化worker集群时执行的内容
 * 参数含义：
     * init-mounts 挂载工作目录
