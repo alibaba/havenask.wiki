@@ -1,1 +1,83 @@
-test
+以下是执行hape的init子命令后生成的hape配置文件
+## 全局配置 global.conf
+* 路径：conf/generated/<domain-name>/global.conf
+* 一般无需修改，hape全局使用的参数
+* 参数含义：
+    * hape-admin
+        * logging-conf 表示日志绝对配置路径
+        * workdir 表示工作目录
+        * enable-daemon-debug 如果用户想要开发hape，打开这个选项可以让每次运行命令时重启admin daemon
+        * enable-cmd-debug 用户执行hape_cmd时想要看hape_cmd的一些详细执行过程可以打开该选项
+    * hape-worker
+        * worker-name-prefix 生成worker名字的格式为<worker-name-prefix>-<domain-name>-<role-name>-<replica-id>-<partition-id>-<partition-from>.<partition-to>
+        * logging-conf 表示日志配置相对路径
+        * workdir 表示工作目录
+        * container-service 
+            * 部署havenask集群时使用的容器服务，目前只支持docker
+        * dfs
+            * havenask集群所使用的文件服务，目前支持hdfs和local（基于ssh rsync的文件分发）
+
+## 宿主机初始化配置  host_init.json
+* 路径：conf/generated/<domain-name>/host/host_init.json
+* 一般无需修改，hape在初始化worker集群时执行的内容
+* 参数含义：
+    * init-mounts 挂载工作目录
+    * init-commands 初始化bash命令
+    * init-packages 初始化依赖包，一般是把hape worker工具上传worker集群
+
+## 集群部署配置 <role>_plan.json
+* 路径：conf/generated/<domain-name>/roles/<role>_plan.json
+* 一般用户会随着需求的迭代而频繁修改这部分文件
+### bs_plan.json
+* processor_info 拉起容器中进程所需信息
+    * packages 拉起进程前装包
+    * image 拉起进程镜像
+    * envs & args：havenask进程启动参数和环境变量
+* index_config bs工作配置
+    * index_info：索引信息，key为索引名
+    * partition_count：某一个表的分片数
+    * config_path：某一个表的配置路径
+    * data_path: 某个表的构建全量的源数据
+    * output_index_path: 某个表构建全量后索引的保存路径
+    * realtime_info
+    * bootstrap.servers：某一个表的实时kafka地址，该字段可选
+    * topic_name：某一个表的实时kafka topic，该字段可选
+* hostips 分配在哪些worker机器上，是一个一维列表
+
+## searcher_plan.json
+* processor_info 拉起容器中进程所需信息
+    * packages 拉起进程前装包
+    * image 拉起进程镜像
+    * envs & args：havenask进程启动参数和环境变量
+* searcher_config searcher工作配置
+    * partition_count：分片数
+    * replica_count：分片重复的行数
+    * config_path：havenask在线配置路径
+* hostips 分配在哪些worker机器上，是一个二维列表
+
+## qrs_plan.json
+*processor_info 拉起容器中进程所需信息
+    * packages 拉起进程前装包
+    * image 拉起进程镜像
+    * envs & args：havenask进程启动参数和环境变量
+* qrs_config qrs工作配置
+    * replica_count：qrs个数
+    * qrs_http_port：qrs查询接口，要保证一台机器上只有一个qrs，否则端口会冲突
+    * config_path：havenask在线配置路径
+* hostips 分配在哪些worker机器上，是一个一维列表
+
+##（可选）<role>_plan.json文件分发支持hdfs
+* <role>_plan.json文件中涉及远端路径的文件路径字段都支持local路径（基于ssh rsync的文件分发）和hdfs路径
+* <role>_plan.json中不支持两种路径混合
+* local路径（默认）
+    * 格式为<文件所在机器ip>:<文件在机器上的绝对路径>，要求该worker集群机器能够ssh打通该ip地址
+*hdfs路径（需要配置）
+        a. 将<domain_name>_hape_config/global.conf中的dfs部分的type修改为hdfs，并提供hadoop和hadoop所使用的jdk的路径，这两个路径要求所有worker机器上都存在
+        b. 将data和配置上传hdfs（产出索引会自动上传）
+        c. 注意host_init.json里面的路径不可修改为hdfs路径，默认用local下发
+```
+[dfs]
+type=hdfs
+hadoop-home=xxx
+hadoop-java-home=xxx
+```
