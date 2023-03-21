@@ -1,5 +1,5 @@
 # 一般排查方法
-可以按照引擎启动的顺序排查
+当遇到集群状态异常时，可以按照引擎启动的顺序排查
 * domain daemon
     * 利用linux ps指令查看是否admin machine上正在运行domain_daemon.py（启动参数包含当前domain的名称）
 * 容器是否运行
