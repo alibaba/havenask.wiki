@@ -44,3 +44,4 @@
         * [TVF](https://github.com/alibaba/havenask/wiki/TVF)
     * [查询结果解读](https://github.com/alibaba/havenask/wiki/%E6%9F%A5%E8%AF%A2%E7%BB%93%E6%9E%9C%E8%A7%A3%E6%9E%90)
 * [Hape分布式工具](https://github.com/alibaba/havenask/wiki/Hape%E5%88%86%E5%B8%83%E5%BC%8F%E5%B7%A5%E5%85%B7)
+   * [Hape快速开始](https://github.com/alibaba/havenask/wiki/Hape%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
