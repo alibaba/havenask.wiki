@@ -45,3 +45,7 @@
     * [查询结果解读](https://github.com/alibaba/havenask/wiki/%E6%9F%A5%E8%AF%A2%E7%BB%93%E6%9E%9C%E8%A7%A3%E6%9E%90)
 * [Hape分布式工具](https://github.com/alibaba/havenask/wiki/Hape%E5%88%86%E5%B8%83%E5%BC%8F%E5%B7%A5%E5%85%B7)
    * [Hape快速开始](https://github.com/alibaba/havenask/wiki/Hape%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
+   * [Hape命令详解](https://github.com/alibaba/havenask/wiki/Hape%E5%91%BD%E4%BB%A4%E8%AF%A6%E8%A7%A3)
+   * [Hape配置详解](https://github.com/alibaba/havenask/wiki/Hape%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)
+   * [Hape常见运维场景](https://github.com/alibaba/havenask/wiki/Hape%E5%B8%B8%E8%A7%81%E8%BF%90%E7%BB%B4%E5%9C%BA%E6%99%AF)
+   * [Hape常见问题](https://github.com/alibaba/havenask/wiki/Hape%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
