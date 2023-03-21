@@ -22,9 +22,9 @@ tar -xzvf hape_depends.tgz
 
 # 生成集群目标
 * 用init子命令初始化集群配置，格式见hape cmd子命令，根据情况填写参数并执行命令。支持使用单台或多台物理机部署分布式
-* 执行以上指令后会在conf/generated/<domain_name>上生成一份配置，由以下两部分组成
-    * havenask集群配置：<domain_name>_biz_config 
-    * hape配置：<domain_name>_hape_config，这个配置的路径是后面的子命令频繁要用的
+* 执行以上指令后会在conf/generated/\<domain_name\>上生成一份配置，由以下两部分组成
+    * havenask集群配置：\<domain_name\>_biz_config 
+    * hape配置：\<domain_name\>_hape_config，这个配置的路径是后面的子命令频繁要用的
 * （可选）根据自己的业务需求调整biz_config，如何修改配置请参考[配置问天引擎](https://github.com/alibaba/havenask/wiki/%E9%85%8D%E7%BD%AE%E9%97%AE%E5%A4%A9%E5%BC%95%E6%93%8E)。
 * （可选）根据具体情况可以调整hape配置。具体含义见《hape cmd配置文件》的hape配置一节
 
@@ -50,7 +50,7 @@ ps -aux | grep domain_daemon
 * 执行gs子命令查看集群状态，参数使用见，支持在单台物理机上跑多个worker容器，也支持多台物理机跑多个容器 hape cmd子命令
 python bin/hape_cmd.py gs  --role all --config conf/generated/<domain-name>/<domain-name>_hape_config
 * 状态格式参考 hape cmd集群状态与目标
-* 集群状态的组织格式为role到worker的映射，worker名字的格式为<worker-name-prefix>-<domain-name>-<role-name>-<replica-id>-<partition-id>-<partition-from>.<partition-to>，例如
+* 集群状态的组织格式为role到worker的映射，worker名字的格式为\<worker-name-prefix\>-\<domain-name\>-\<role-name\>-\<replica-id\>-\<partition-id\>-\<partition-from\>.\<partition-to\>，例如
 
 ```
 {
