@@ -65,8 +65,8 @@ type = local
 }
 ```
 
-## 集群部署配置 <role>_plan.json
-* 路径：conf/generated/<domain-name>/roles/<role>_plan.json
+## 集群部署配置 \<role\>_plan.json
+* 路径：conf/generated/\<domain-name\>/roles/\<role\>_plan.json
 * 一般用户会随着需求的迭代而频繁修改这部分文件
 ### bs_plan.json
 * processor_info 拉起容器中进程所需信息
