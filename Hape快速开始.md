@@ -6,7 +6,7 @@
 git clone git@github.com:alibaba/havenask.git
 ```
 
-* 下载hape工具三方依赖。在[release页面](https://github.com/alibaba/havenask/releases)中选择最新的release版本。下载assests下的hape_depends.tgz
+* 下载hape工具三方依赖。在[release页面](https://github.com/alibaba/havenask/releases)中选择最新的release版本。下载assests的hape_depends.tgz
 ```
 tar -xzvf hape_depends.tgz
 cp -r hape_depends havenask/hape/ 
@@ -22,7 +22,7 @@ cd havenask/hape
     * 确保当前机器能够ssh免密联通hape分布式工具所在机器
     * 确保每一个机器上安装了docker，且使用上述账号执行docker命令时无需sudo
     * 确保每一台机器上安装了linux rsync指令用于分发文件
-    * 在下文执行init命令后还要检查hape config下的roles下的\<role\>_plan.json里面的image，确保每一台机器上都已经拉取了该镜像
+    * 在下文执行init命令后还要检查hape config的roles下的\<role\>_plan.json里面的image，确保每一台机器上都已经拉取了该镜像
 
 # 生成集群目标
 * 用init子命令初始化集群配置，格式见hape cmd子命令，根据情况填写参数并执行命令。支持使用单台或多台物理机部署分布式。这里注意如果在hape分布式工具所在机器上也部署hape worker，那么需要确保该机器能够免密ssh登录自己
