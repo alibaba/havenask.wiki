@@ -61,10 +61,8 @@
 * last-user-target-timestamp：最近执行的一条命令的时间
 * bs特有字段：
     * generation_id 索引版本号
-* searcher特有字段:
-    * subscribe_info 服务信息
 * qrs特有字段：
-    * subscribe_info 挂载的searcher服务信息集合，havenask由于只支持sql模式，所以只需关注其中的default_sql_biz
+    * subscribe_info 当所有searcher启动成功后会出现，表示挂载的searcher服务信息集合。havenask由于只支持sql模式，所以只需关注其中的default_sql_biz
 
 ```
 {
