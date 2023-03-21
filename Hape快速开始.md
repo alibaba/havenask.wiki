@@ -50,8 +50,12 @@ ps -aux | grep domain_daemon
 ```
 
 # 查看集群状态
-* 执行gs子命令查看集群状态，参数使用见，支持在单台物理机上跑多个worker容器，也支持多台物理机跑多个容器 hape cmd子命令
+* 执行gs子命令查看集群状态，参数使用见[Hape命令详解](https://github.com/alibaba/havenask/wiki/Hape%E5%91%BD%E4%BB%A4%E8%AF%A6%E8%A7%A3)
+
+```
 python bin/hape_cmd.py gs  --role all --config conf/generated/<domain-name>/<domain-name>_hape_config
+```
+
 * 状态格式参考 hape cmd集群状态与目标
 * 集群状态的组织格式为role到worker的映射，worker名字的格式为\<worker-name-prefix\>-\<domain-name\>-\<role-name\>-\<replica-id\>-\<partition-id\>-\<partition-from\>.\<partition-to\>，例如
 
