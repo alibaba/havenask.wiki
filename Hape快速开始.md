@@ -50,7 +50,7 @@ ps -aux | grep domain_daemon
 ```
 
 # 查看集群状态
-* 执行gs子命令查看集群状态，参数使用见[Hape命令详解](https://github.com/alibaba/havenask/wiki/Hape%E5%91%BD%E4%BB%A4%E8%AF%A6%E8%A7%A3)
+* 执行gs子命令查看集群状态，使用方法见[Hape命令详解](https://github.com/alibaba/havenask/wiki/Hape%E5%91%BD%E4%BB%A4%E8%AF%A6%E8%A7%A3)
 
 ```
 python bin/hape_cmd.py gs  --role all --config conf/generated/<domain-name>/<domain-name>_hape_config
