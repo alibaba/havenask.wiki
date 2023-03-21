@@ -26,6 +26,11 @@ cd havenask/hape
 
 # 生成集群目标
 * 使用[命令详解](https://github.com/alibaba/havenask/wiki/Hape%E5%91%BD%E4%BB%A4%E8%AF%A6%E8%A7%A3)中的init子命令初始化集群配置。支持使用单台或多台物理机部署分布式。这里注意如果在hape分布式工具所在机器上也部署hape worker，那么需要确保该机器能够免密ssh登录自己
+
+```
+python bin/hape_cmd.py init --iplist <iplist>  --domain_name <domain_name> --index <index_name:partition_count> <realtime optional arguments>
+```
+
 * 执行以上指令后会在conf/generated/\<domain_name\>上生成一份配置，由以下两部分组成
     * havenask引擎配置：\<domain_name\>_biz_config 
     * hape配置：\<domain_name\>_hape_config，这个配置的路径是后面的子命令频繁要用的
