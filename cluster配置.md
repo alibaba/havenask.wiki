@@ -8,6 +8,7 @@ cluster配置中同时包含在线部分 (ha3) 配置和离线 (build_service) �
 - swift_config，processed doc swift 配置，以及 builder 的 swift reader 配置。
 - cluster_config, cluster相关配置。
 - slow_node_detect_config, 针对cluster级别的慢节点检测配置
+- realtime: true表示开启实时功能，[实时功能使用文档](https://github.com/alibaba/havenask/wiki/%E5%AE%9E%E6%97%B6%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3)
 
 一个完整的cluster配置文件in0_cluster.json示例如下：
 ```
