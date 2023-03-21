@@ -39,7 +39,7 @@ hape_cmd domain隔离
 * 以下的所有操作都需要基于场景二中有关变更切流的描述进行操作
 ## 变更biz config
 1. 切流变更
-2. 使用upc子命令下发<role>_plan.json中的新config（不支持bs）
+2. 使用upc子命令下发\<role\>_plan.json中的新config（不支持bs）
 3. 使用gs和gt子命令查看集群状态
 4. 恢复服务
 
@@ -61,7 +61,7 @@ hape_cmd domain隔离
     * 修改数据分片分布的变更索引操作
 * 步骤：
     * 切流变更
-    * 使用start 子命令下发最新的<role>_plan.json
+    * 使用start 子命令下发最新的\<role\>_plan.json
     * 使用gs和gt子命令查看集群状态
     * 注意：如果seacher被重启了，qrs也必须重启，否则还会保留旧的查询服务订阅信息
     * 恢复服务
