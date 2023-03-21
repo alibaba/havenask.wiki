@@ -3,6 +3,7 @@
 1. 使用hape cmd子命令init初始化命令，其中index参数允许设置单份索引或者多份索引
 2. 根据实际需求调整init初始化得到的<role>_plan.json。如果涉及修改partition数，还需要联动修改biz config中相关参数
 3. 使用hape cmd子命令check校验集群是否存在异常配置
+
 ## 步骤2：启动集群
 1. 使用hape cmd子命令start启动集群
 2. 使用hape cmd子命令gs查看集群状态，如果bs worker的状态全部都为finished，qrs/searcher的状态全部都为runing说明集群启动成功
@@ -21,11 +22,12 @@ hape_cmd domain隔离
 变更切流
 * 当需要变更一个搜索服务时（配置、索引、安装包等），用户同样可以先将一个domain的qrs ip摘除，变更当前集群，完成后重新加入服务发现。然后再对另一个domain做同样的事情
 
-# 场景三：每日定期索引全量整理
-* 当前版本的haveask还不支持自动索引整理，但是支持了实时数据写入。因此需要每日定期做索引全量重建，以防实时写满内存以及索引碎片化
+# 场景三：实时写入与定期索引全量整理
+* 当前版本的haveask还不支持自动索引整理，但是支持了实时数据写入。因此需要定期做索引全量重建，以防实时写满内存以及索引碎片化
 ## 步骤1：运行bs全量任务
 1. 修改bs_plan.json中的data_path为今天要跑的全量任务源数据地址，利用hape cmd的子命令build_full_index启动bs构建全量索引
-2. 利用hape cmd的gt子命令可以看到新的全量的版本号generation_id，利用gs子命令可以查看该版本全量是否完成，以及完成后的索引产出路径
+2. 参考[bs_plan.json](https://github.com/alibaba/havenask/wiki/Hape%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3#bs_planjson)中的kafka_start_timestamp参数设定全量切换后从哪个时间戳开始消费实时消息
+3. 利用hape cmd的gt子命令可以看到新的全量的版本号generation_id，利用gs子命令可以查看该版本全量是否完成，以及完成后的索引产出路径
 
 ## 步骤2：下发全量索引
 1. 假设当前搜索服务有两个domain：domain1和domain2
