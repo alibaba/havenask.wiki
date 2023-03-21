@@ -38,7 +38,7 @@ python bin/hape_cmd.py <sub-command> -h
 * 可选参数
     * 只有需要写入实时数据时需要的参数，可以不填
     * --rt_addr：实时数据的消息队列地址
-    * --index_rt_topics：每份索引对应的消息队列topic名，和--index参数里面的索引名一一对应，格式为<index1-topic>,<index2-topic>（注意，这个实时topic并非hape自动创建，而是需要消息队列中已经存在）
+    * --index_rt_topics：每份索引对应的消息队列topic名，和--index参数里面的索引名一一对应，格式为\<index1-topic\>,\<index2-topic\>（注意，这个实时topic并非hape自动创建，而是需要消息队列中已经存在）
 ## check
 * 作用：在启动之前，对于集群进行基础的校验，当存在异常时会抛出错误。校验包含但不局限于以下内容
     * 集群是否联通
