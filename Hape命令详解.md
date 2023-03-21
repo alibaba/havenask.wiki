@@ -105,7 +105,7 @@ python bin/hape_cmd.py <sub-command> -h
     * --config：hape config路径
     * --index_name: 要重新构建的索引名称
 * 说明：
-    * 执行该命令后可以用gs和gt子命令检测当前集群状态
+    * 执行该命令后可以用gs和gt子命令检测当前集群状态，其中gt命令可以看到即将产出的版本号generation_id
     * 该命令不自动将索引下发searcher，需要结合upf子命令
     * 该命令会自动产生新的索引版本号
 
