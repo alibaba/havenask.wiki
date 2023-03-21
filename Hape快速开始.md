@@ -62,7 +62,7 @@ ps -aux | grep domain_daemon
 python bin/hape_cmd.py gs  --role all --config conf/generated/<domain-name>/<domain-name>_hape_config
 ```
 
-* 状态格式参考 hape cmd集群状态与目标
+* 状态格式参考 [hape cmd集群状态与目标](https://github.com/alibaba/havenask/wiki/hape%E9%9B%86%E7%BE%A4%E7%8A%B6%E6%80%81%E4%B8%8E%E7%9B%AE%E6%A0%87%E8%AF%A6%E8%A7%A3)
 * 集群状态的组织格式为role到worker的映射，worker名字的格式为\<worker-name-prefix\>-\<domain-name\>-\<role-name\>-\<replica-id\>-\<partition-id\>-\<partition-from\>.\<partition-to\>，例如
 
 ```
