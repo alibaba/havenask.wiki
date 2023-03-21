@@ -24,9 +24,8 @@ python bin/hape_cmd.py <sub-command> -h
 * 作用：帮助用户创建一份基本的集群配置
 * 说明：
     * 创建的配置包括
-        * biz config，也即引擎实际加载的在离线配置
-        * hape config，部署havenask集群的计划，计划中的引擎在线离线配置都指向上面的这份biz config
-        * 用户可以用生成的hape config配置运行其他子命令，也可以在该基础上根据自己的需求调整。配置格式见[hape配置详解](https://github.com/alibaba/havenask/wiki/Hape%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)
+        * biz config，也即引擎实际加载的在离线配置，用户可以用户可以用生成的biz config配置运行其他子命令，也可以根据自己的业务需求调整biz_config，如何修改配置请参考[配置问天引擎](https://github.com/alibaba/havenask/wiki/%E9%85%8D%E7%BD%AE%E9%97%AE%E5%A4%A9%E5%BC%95%E6%93%8E)。
+        * hape config，部署havenask集群的计划，计划中的引擎在线离线配置都指向上面的这份biz config。用户可以用生成的hape config配置运行其他子命令，也可以在该基础上根据自己的需求调整。配置格式见[hape配置详解](https://github.com/alibaba/havenask/wiki/Hape%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)
 * 必选参数
     * --domain_name：想要创建的havenask集群名称
     * --iplist：用户提供的集群物理机ip列表，格式为<ip1>,<ip2>,<ip3>
