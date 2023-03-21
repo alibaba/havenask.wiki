@@ -167,7 +167,7 @@ type = local
     * replica_count：qrs个数
     * qrs_http_port：qrs查询接口，要保证一台机器上只有一个qrs，否则端口会冲突
     * config_path：havenask在线配置路径
-* hostips 分配在哪些worker机器上，是一个一维列表
+* hostips 分配在哪些worker机器上，是一个一维列表（注意，不要在一个机器上部署多个qrs，否则会端口冲突！！！）
 
 ```
 {
@@ -195,10 +195,10 @@ type = local
 * \<role\>_plan.json中不支持两种路径混合
 * local路径（默认）
     * 格式为<文件所在机器ip>:<文件在机器上的绝对路径>，要求该worker集群机器能够ssh打通该ip地址
-*hdfs路径（需要配置）
-        a. 将<domain_name>_hape_config/global.conf中的dfs部分的type修改为hdfs，并提供hadoop和hadoop所使用的jdk的路径，这两个路径要求所有worker机器上都存在
-        b. 将data和配置上传hdfs（产出索引会自动上传）
-        c. 注意host_init.json里面的路径不可修改为hdfs路径，默认用local下发
+* hdfs路径（需要配置，步骤如下）
+    * 将<domain_name>_hape_config/global.conf中的dfs部分的type修改为hdfs，并提供hadoop和hadoop所使用的jdk的路径，这两个路径要求所有worker机器上都存在
+    * 将data和配置上传hdfs（产出索引会自动上传）
+    * 注意host_init.json里面的路径不可修改为hdfs路径，默认用local下发
 ```
 [dfs]
 type=hdfs
