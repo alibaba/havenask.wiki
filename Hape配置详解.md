@@ -1,4 +1,5 @@
-以下是执行hape的init子命令后生成的hape配置文件
+## 介绍
+以下是执行hape的init子命令后生成的hape配置文件，用户可以在生成文件的基础上调整
 ## 全局配置 global.conf
 * 路径：conf/generated/<domain-name>/global.conf
 * 一般无需修改，hape全局使用的参数
@@ -9,13 +10,34 @@
         * enable-daemon-debug 如果用户想要开发hape，打开这个选项可以让每次运行命令时重启admin daemon
         * enable-cmd-debug 用户执行hape_cmd时想要看hape_cmd的一些详细执行过程可以打开该选项
     * hape-worker
-        * worker-name-prefix 生成worker名字的格式为<worker-name-prefix>-<domain-name>-<role-name>-<replica-id>-<partition-id>-<partition-from>.<partition-to>
+        * worker-name-prefix 生成worker名字的格式为\<worker-name-prefix\>-\<domain-name\>-\<role-name\>-\<replica-id\>-\<partition-id\>-\<partition-from\>.\<partition-to\>
         * logging-conf 表示日志配置相对路径
         * workdir 表示工作目录
         * container-service 
             * 部署havenask集群时使用的容器服务，目前只支持docker
         * dfs
             * havenask集群所使用的文件服务，目前支持hdfs和local（基于ssh rsync的文件分发）
+            * 下文中的\<role\>_plan.json中的涉及文件路径的地方，默认协议为local，路径格式为\<ip\>:\<绝对路径\>
+
+```
+[hape-worker]
+worker-name-prefix = havenask
+logging-conf = package/worker_logging.conf
+workdir = /home/xxx/havenask/hape/workers
+
+[hape-admin]
+daemon-process-interval-sec = 1
+logging-conf = /home/xxx/havenask/hape/conf/generated/shop/shop_hape_config/logging/admin_logging.conf
+enable-daemon-debug = False
+enable-cmd-debug = False
+workdir = /home/xxx/havenask/hape/admin
+
+[container-service]
+type = docker
+
+[dfs]
+type = local
+```
 
 ## 宿主机初始化配置  host_init.json
 * 路径：conf/generated/<domain-name>/host/host_init.json
@@ -24,6 +46,24 @@
     * init-mounts 挂载工作目录
     * init-commands 初始化bash命令
     * init-packages 初始化依赖包，一般是把hape worker工具上传worker集群
+
+```
+{
+    "init-mounts": {
+        "${workdir}": "${workdir}", 
+        "${workdir}/package": "${workdir}/package", 
+        "/etc/hosts": "/etc/hosts"
+    }, 
+    "init-commands": [
+        "ln -s /ha3_install ${workdir}/package/ha3_install"
+    ], 
+    "init-packages": [
+        "xxx:/home/yyy/havenask/hape/conf/generated/shop/shop_hape_config/logging/worker_logging.conf", 
+        "xxx:/home/yyy/havenask/hape/conf/generated/shop/shop_hape_config/global.conf", 
+        "xxx:/home/yyy/havenask/hape/hape"
+    ]
+}
+```
 
 ## 集群部署配置 <role>_plan.json
 * 路径：conf/generated/<domain-name>/roles/<role>_plan.json
@@ -44,6 +84,46 @@
     * topic_name：某一个表的实时kafka topic，该字段可选
 * hostips 分配在哪些worker机器上，是一个一维列表
 
+```
+{
+    "host_ips": [
+        "aaa", 
+        "bbb"
+    ], 
+    "processor_info": {
+        "envs": {}, 
+        "image": "registry.cn-hangzhou.aliyuncs.com/havenask/ha3_runtime:0.3.0", 
+        "args": [], 
+        "packages": []
+    }, 
+    "index_config": {
+        "index_info": {
+            "in0": {
+                "partition_count": 2, 
+                "data_path": "xxx:/home/yyy/havenask/hape/conf/templates/data", 
+                "realtime_info": {
+                    "bootstrap.servers": "ccc", 
+                    "topic_name": "ddd"
+                }, 
+                "output_index_path": "xxx:/home/yyy/havenask/hape/index/shop/in0", 
+                "config_path": "xxx:/home/yyy/havenask/hape/conf/generated/shop/shop_biz_config/shop_offline_config"
+            }, 
+            "in1": {
+                "partition_count": 1, 
+                "data_path": "xxx:/home/yyy/havenask/hape/conf/templates/data", 
+                "realtime_info": {
+                    "bootstrap.servers": "ccc", 
+                    "topic_name": "fff"
+                }, 
+                "output_index_path": "xxx:/home/yyy/havenask/hape/index/shop/in1", 
+                "config_path": "xxx:/home/yyy/havenask/hape/conf/generated/shop/shop_biz_config/shop_offline_config"
+            }
+        }
+    }
+}
+```
+
+
 ## searcher_plan.json
 * processor_info 拉起容器中进程所需信息
     * packages 拉起进程前装包
@@ -54,6 +134,29 @@
     * replica_count：分片重复的行数
     * config_path：havenask在线配置路径
 * hostips 分配在哪些worker机器上，是一个二维列表
+
+```
+{
+    "searcher_config": {
+        "partition_count": 2, 
+        "replica_count": 1, 
+        "config_path": "xxx:/home/yyy/havenask/hape/conf/generated/shop/shop_biz_config/shop_online_config"
+    }, 
+    "processor_info": {
+        "envs": {}, 
+        "image": "registry.cn-hangzhou.aliyuncs.com/havenask/ha3_runtime:0.3.0", 
+        "args": [], 
+        "packages": []
+    }, 
+    "host_ips": [
+        [
+            "aaa", 
+            "bbb"
+        ]
+    ]
+}
+```
+
 
 ## qrs_plan.json
 *processor_info 拉起容器中进程所需信息
@@ -66,9 +169,30 @@
     * config_path：havenask在线配置路径
 * hostips 分配在哪些worker机器上，是一个一维列表
 
-##（可选）<role>_plan.json文件分发支持hdfs
-* <role>_plan.json文件中涉及远端路径的文件路径字段都支持local路径（基于ssh rsync的文件分发）和hdfs路径
-* <role>_plan.json中不支持两种路径混合
+```
+{
+    "host_ips": [
+        "aaa"
+    ], 
+    "processor_info": {
+        "envs": {}, 
+        "image": "registry.cn-hangzhou.aliyuncs.com/havenask/ha3_runtime:0.3.0", 
+        "args": [], 
+        "packages": []
+    }, 
+    "qrs_config": {
+        "replica_count": 1, 
+        "qrs_http_port": 48000, 
+        "config_path": "xxx:/home/yyy/havenask/hape/conf/generated/shop/shop_biz_config/shop_online_config"
+    }
+}
+```
+
+
+
+## （可选）\<role\>_plan.json文件分发支持hdfs
+* \<role\>_plan.json文件中涉及远端路径的文件路径字段都支持local路径（基于ssh rsync的文件分发）和hdfs路径
+* \<role\>_plan.json中不支持两种路径混合
 * local路径（默认）
     * 格式为<文件所在机器ip>:<文件在机器上的绝对路径>，要求该worker集群机器能够ssh打通该ip地址
 *hdfs路径（需要配置）
