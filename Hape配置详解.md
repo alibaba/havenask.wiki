@@ -82,6 +82,7 @@ type = local
     * realtime_info
         * bootstrap.servers：某一个表的实时kafka地址，该字段可选
         * topic_name：某一个表的实时kafka topic，该字段可选
+        * kafka_start_timestamp: (可选参数，字符串类型)起始消费时间戳(us)，如果不传该参数默认从topic的起始开始消费
 * hostips 分配在哪些worker机器上，是一个一维列表
 
 ```
