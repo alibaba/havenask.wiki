@@ -16,8 +16,10 @@
     * index_path 索引路径
 * qrs特有字段：
     * qrs_http_port qrs查询端口
+    * subscribe_info 在--level detail选项下特有字段，表示qrs挂载的searcher服务信息，只需关注其中的default_sql_biz
 * searcher特有字段：
     * index_info 表示当前searcher已经加载的索引，index_info的格式为index_name到index_path的映射
+    * subscribe_info 在--level detail选项下特有字段，表示searcher对外服务信息，只需关注其中的default_sql_biz
 * gs命令在--level detail选项下的特有字段：
     * starter：表示拉起引擎的脚本命令
 
