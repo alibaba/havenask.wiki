@@ -28,7 +28,7 @@ python bin/hape_cmd.py <sub-command> -h
         * hape config，部署havenask集群的计划，计划中的引擎在线离线配置都指向上面的这份biz config。用户可以用生成的hape config配置运行其他子命令，也可以在该基础上根据自己的需求调整。配置格式见[hape配置详解](https://github.com/alibaba/havenask/wiki/Hape%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)
 * 必选参数
     * --domain_name：想要创建的havenask集群名称
-    * --iplist：用户提供的集群物理机ip列表，格式为<ip1>,<ip2>,<ip3>
+    * --iplist：用户提供的集群物理机ip列表，格式为\<ip1\>,\<ip2\>,\<ip3\>
         * 分布式havenask的容器会平均分布在这些ip上。如果没有多台物理机，可以只填当前机器的ip，那么此时hape admin和worker都会在当前机器启动
         * 如果想要指定bs/searcher/qrs具体用哪些ip的机器，可以在init执行完后，基于[hape配置详解](https://github.com/alibaba/havenask/wiki/Hape%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)中hostips参数说明进行调整
     * --index：想要在havenask集群中创建哪些名称的索引
