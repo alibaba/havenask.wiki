@@ -1,7 +1,7 @@
 # 场景一：启停单索引/多索引集群
 ## 步骤1：初始化
 1. 使用hape cmd子命令init初始化命令，其中index参数允许设置单份索引或者多份索引
-2. 根据实际需求调整init初始化得到的<role>_plan.json。如果涉及修改partition数，还需要联动修改biz config中相关参数
+2. 根据实际需求调整init初始化得到的\<role\>_plan.json。如果涉及修改partition数，还需要联动修改biz config中相关参数
 3. 使用hape cmd子命令check校验集群是否存在异常配置
 
 ## 步骤2：启动集群
