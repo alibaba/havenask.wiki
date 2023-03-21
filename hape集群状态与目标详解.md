@@ -54,11 +54,17 @@
 ```
 
 # gt子命令结果格式（final-target）
-* plan：和hape cmd集群状态与目标中的<role>_plan.json基本一致
+* plan：和hape cmd集群状态与目标中的\<role\>_plan.json基本一致
 * ipaddr：表示该worker分派到哪个宿主机
 * host_init：宿主机初始化相关
 * user_cmd：记录了最近执行的一条命令
 * last-user-target-timestamp：最近执行的一条命令的时间
+* bs特有字段：
+    * generation_id 索引版本号
+* searcher特有字段:
+    * subscribe_info 服务信息
+* qrs特有字段：
+    * subscribe_info 挂载的searcher服务信息集合，havenask由于只支持sql模式，所以只需关注其中的default_sql_biz
 
 ```
 {
