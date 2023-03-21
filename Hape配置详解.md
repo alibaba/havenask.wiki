@@ -10,7 +10,7 @@
         * enable-daemon-debug 如果用户想要开发hape，打开这个选项可以让每次运行命令时重启admin daemon
         * enable-cmd-debug 用户执行hape_cmd时想要看hape_cmd的一些详细执行过程可以打开该选项
     * hape-worker
-        * worker-name-prefix 生成worker名字的格式为\<worker-name-prefix\>-\<domain-name\>-\<role-name\>-\<replica-id\>-\<partition-id\>-\<partition-from\>.\<partition-to\>
+        * worker-name-prefix 生成worker名字的格式为\<worker-name-prefix\>-\<domain-name\>-\<role-name\>-\<replica-id\>-\<partition-id\>-\<partition-from\>.\<partition-to\>（多表bs情况下role-name替换为index_<index-name>）
         * logging-conf 表示日志配置相对路径
         * workdir 表示工作目录
         * container-service 
