@@ -1,48 +1,51 @@
 # 初始化集群
-* 下载hape工具并安装依赖
+* 在开始前请阅读[hape介绍](https://github.com/alibaba/havenask/wiki/Hape%E5%88%86%E5%B8%83%E5%BC%8F%E5%B7%A5%E5%85%B7)了解基础概念
+* 克隆havenask仓库
 
 ```
-git clone -b release/havenask-0.3 git@github.com:alibaba/havenask.git
-cd havenask/hape
-## hape工具python三方依赖
-cd hape_depends
+git clone git@github.com:alibaba/havenask.git
+```
+
+* 下载hape工具三方依赖。在[release页面](https://github.com/alibaba/havenask/releases)中选择最新的release版本。下载assests下的hape_depends.tgz
+```
 tar -xzvf hape_depends.tgz
+cp -r hape_depends havenask/hape/ 
+cd havenask/hape
 ```
 
 # 集群物理机环境准备
-* 集群物理机需要做以下准备
-    * hape tool所在机器:
-        * 安装了python 2.7，并将python 2.7置为默认python（推荐使用conda或者virtualenv管理）
-        * 确保能够ssh免密联通worker，可以使用ssh-copy-id指令实现。如果init子命令的iplist中包含admin机器，那么还需要admin对自己执行ssh-copy-id打通
-    * hape worker机器: 
-        * 确保集群中每一个机器上都有与主控机执行命令时相同的账号以及账号对应的home目录
-        * 确保每一个机器上安装了docker，且使用上述账号执行docker命令时无需sudo
-        * 确保每一台机器上安装了linux rsync指令
-        * 根据hape config下的roles下的<role>_plan.json里面的image，确保每一台机器上都已经docker pull了该image
+* hape分布式工具所在机器:
+    * 安装了python 2.7，并将python 2.7置为默认python（推荐使用conda或者virtualenv管理）
+    * 确保当前机器能够ssh免密联通worker，可以使用ssh-copy-id指令实现
+* hape worker机器: 
+    * 确保集群中每一个机器上都有与上述hape工具执行命令时相同的账号以及账号对应的home目录
+    * 确保当前机器能够ssh免密联通hape分布式工具所在机器
+    * 确保每一个机器上安装了docker，且使用上述账号执行docker命令时无需sudo
+    * 确保每一台机器上安装了linux rsync指令用于分发文件
+    * 在下文执行init命令后还要检查hape config下的roles下的\<role\>_plan.json里面的image，确保每一台机器上都已经拉取了该镜像
 
 # 生成集群目标
-* 用init子命令初始化集群配置，格式见hape cmd子命令，根据情况填写参数并执行命令。支持使用单台或多台物理机部署分布式
+* 用init子命令初始化集群配置，格式见hape cmd子命令，根据情况填写参数并执行命令。支持使用单台或多台物理机部署分布式。这里注意如果在hape分布式工具所在机器上也部署hape worker，那么需要确保该机器能够免密ssh登录自己
 * 执行以上指令后会在conf/generated/\<domain_name\>上生成一份配置，由以下两部分组成
     * havenask集群配置：\<domain_name\>_biz_config 
     * hape配置：\<domain_name\>_hape_config，这个配置的路径是后面的子命令频繁要用的
 * （可选）根据自己的业务需求调整biz_config，如何修改配置请参考[配置问天引擎](https://github.com/alibaba/havenask/wiki/%E9%85%8D%E7%BD%AE%E9%97%AE%E5%A4%A9%E5%BC%95%E6%93%8E)。
 * （可选）根据具体情况可以调整hape配置。具体含义见《hape cmd配置文件》的hape配置一节
 
-* 检查集群
-可以用下文中的子命令check来检测
-    * 如果提示docker有问题，尝试执行sudo chmod 666 /var/run/docker.sock
-
+* 集群异常检测
 ```
+## 如果提示docker有问题，且镜像都已经拉取，尝试执行sudo chmod 666 /var/run/docker.sock
+## 如果提示一个ip到另一个ip执行命令错误，说明两台机器没有打通
 python bin/hape_cmd.py check --config conf/generated/<domain-name>/<domain-name>_hape_config
 ```
 
 
 # 启动集群
-* 执行以下指令后，用户目标会被保存，并在后台被admin domain daemon被异步执行。由于是异步执行，因此一般每条运维指令都要等待一定时间
+* 执行以下指令后，用户目标会被保存，并在后台被domain daemon被异步执行。由于是异步执行，因此一般每条运维指令都要等待一定时间
 
 ```
 python bin/hape_cmd.py start  --role all --config conf/generated/<domain-name>/<domain-name>_hape_config
-## 可以通过以下指令确认admin domain daemon已经被启动了
+## 可以通过以下指令确定domain daemon已经被启动了
 ps -aux | grep domain_daemon
 ```
 
