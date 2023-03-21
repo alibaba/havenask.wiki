@@ -41,9 +41,9 @@ python bin/hape_cmd.py <sub-command> -h
     * --rt_addr：实时数据的消息队列地址
     * --index_rt_topics：每份索引对应的消息队列topic名，和--index参数里面的索引名一一对应，格式为<index1-topic>,<index2-topic>（注意，这个实时topic并非hape自动创建，而是需要消息队列中已经存在）
 ## check
-* 作用：在启动之前，对于havenask集群和hape配置中进行基础的校验，当存在异常时会抛出错误。校验包含以下内容
+* 作用：在启动之前，对于集群进行基础的校验，当存在异常时会抛出错误。校验包含但不局限于以下内容
     * 集群是否联通
-    * 镜像是否拉取，如果没有拉取，该子命令会帮助拉取
+    * 镜像是否拉取
     * 校验是否安装了必要的linux工具
     * 校验用户的hape配置中replica数与partition数是否与host_ips的行列数一致
 * 必选参数
@@ -126,7 +126,7 @@ python bin/hape_cmd.py <sub-command> -h
     * --config：hape config路径
 * 说明
     * 执行该命令后可以用gs和gt子命令检测当前集群状态
-    * 包会安装在<worker的工作目录>/package/下
+    * 包会安装在<worker工作目录>/package/下
 
 ## restart_daemon
 * 作用：重启某个domain daemon
