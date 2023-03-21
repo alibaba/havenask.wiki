@@ -37,7 +37,7 @@ python bin/hape_cmd.py init --iplist <iplist>  --domain_name <domain_name> --ind
 * （可选）根据自己的业务需求调整biz_config，如何修改配置请参考[配置问天引擎](https://github.com/alibaba/havenask/wiki/%E9%85%8D%E7%BD%AE%E9%97%AE%E5%A4%A9%E5%BC%95%E6%93%8E)。
 * （可选）根据具体情况可以调整hape配置。具体含义见《hape cmd配置文件》的hape配置一节
 
-* 集群异常检测
+# 集群异常检测
 ```
 ## 如果提示docker有问题，且镜像都已经拉取，尝试执行sudo chmod 666 /var/run/docker.sock
 ## 如果提示一个ip到另一个ip执行命令错误，说明两台机器没有打通
