@@ -25,7 +25,7 @@ cd havenask/hape
     * 在下文执行init命令后还要检查hape config的roles下的\<role\>_plan.json里面的image，确保每一台机器上都已经拉取了该镜像
 
 # 生成集群目标
-* 用init子命令初始化集群配置，格式见hape cmd子命令，根据情况填写参数并执行命令。支持使用单台或多台物理机部署分布式。这里注意如果在hape分布式工具所在机器上也部署hape worker，那么需要确保该机器能够免密ssh登录自己
+* 使用[命令详解](https://github.com/alibaba/havenask/wiki/Hape%E5%91%BD%E4%BB%A4%E8%AF%A6%E8%A7%A3)中的init子命令初始化集群配置。支持使用单台或多台物理机部署分布式。这里注意如果在hape分布式工具所在机器上也部署hape worker，那么需要确保该机器能够免密ssh登录自己
 * 执行以上指令后会在conf/generated/\<domain_name\>上生成一份配置，由以下两部分组成
     * havenask引擎配置：\<domain_name\>_biz_config 
     * hape配置：\<domain_name\>_hape_config，这个配置的路径是后面的子命令频繁要用的
