@@ -91,7 +91,7 @@ python bin/hape_cmd.py <sub-command> -h
 * 说明：目标的格式见[hape cmd集群状态与目标](https://github.com/alibaba/havenask/wiki/hape%E9%9B%86%E7%BE%A4%E7%8A%B6%E6%80%81%E4%B8%8E%E7%9B%AE%E6%A0%87%E8%AF%A6%E8%A7%A3)
 
 ## upc(update config)
-* 作用：把hape cmd配置文件里<role>_plan.json最新修改的config_path上的biz config下发到havenask在线集群对应role的worker上。这个过程不会停止worker的容器，但是会暂时不可服务
+* 作用：把hape cmd配置文件里\<role\>_plan.json最新修改的config_path上的biz config下发到havenask在线集群对应role的worker上。这个过程不会停止worker的容器，但是会暂时不可服务
 * 必选参数：
     * --config：hape config路径
     * --role：searcher/qrs 操作指定类型的havenask workers（不支持bs，bs可以修改config后用start子命令重新运行）
