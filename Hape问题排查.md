@@ -23,12 +23,14 @@
 # Searcher常见异常
 * 索引(<worker工作目录>/runtimedata)、biz config(<worker工作目录>/worker_config)没有下发
 * part_searcher_starter脚本没有成功启动进程，可以查看worker daemon和引擎日志排查
+* 重启searcher后无法查询，是因为需要重启qrs来更新searcher挂载信息
 
 # Qrs常见异常
 * biz config(<worker工作目录>/worker_config)没有下发
 * searcher的subscribe_info没有下发到qrs或者有错误
 * part_searcher_starter脚本没有成功启动进程，可以查看worker daemon和引擎日志排查
 * 一个机器上部署了多个Qrs worker导致端口冲突
+
 
 # docker常见异常
 * 如果发现gs子命令一直返回preparing，且docker ps发现没有容器创建
