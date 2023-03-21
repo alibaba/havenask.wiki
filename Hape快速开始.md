@@ -38,6 +38,7 @@ python bin/hape_cmd.py init --iplist <iplist>  --domain_name <domain_name> --ind
 * （可选）根据具体情况可以调整hape配置。具体含义见《hape cmd配置文件》的hape配置一节
 
 # 集群异常检测
+* 执行以下命令检查集群配置是否有异常
 ```
 ## 如果提示docker有问题，且镜像都已经拉取，尝试执行sudo chmod 666 /var/run/docker.sock
 ## 如果提示一个ip到另一个ip执行命令错误，说明两台机器没有打通
