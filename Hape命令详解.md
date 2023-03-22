@@ -94,7 +94,7 @@ python bin/hape_cmd.py <sub-command> -h
 * 作用：把hape cmd配置文件里\<role\>_plan.json最新修改的config_path上的biz config下发到havenask在线集群对应role的worker上。这个过程不会停止worker的容器，但是会暂时不可服务
 * 必选参数：
     * --config：hape config路径
-    * --role：searcher/qrs 操作指定类型的havenask workers（不支持bs，bs可以修改config后用start子命令重新运行）
+    * --role：searcher/qrs 操作指定类型的havenask workers（不支持bs，bs可以修改config后用start或build_full_index子命令重新运行）
 * 说明
     * 新的config path必须与原来的config path不一样才会生效，仅仅是修改原有config path上的文件不会生效
     * 执行该命令后可以用gs和gt子命令检测当前集群状态
