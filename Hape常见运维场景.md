@@ -48,8 +48,8 @@ hape_cmd domain隔离
 2. 使用build_full_index命令基于bs_plan.json构建新索引
 3. 使用gs和gt子命令查看集群状态
 4. 当构建完成时分为两种情况：
-    a. 如果没有修改数据分片分布（如修改源数据路径、索引产出路径、bs worker的biz配置路径），使用upf子命令下发新索引路径
-    b. 如果修改了数据分片分布（如修改partition数、增加删除索引），则需要使用start命令重启searcher，见下一节
+    * 如果没有修改数据分片分布（如修改源数据路径、索引产出路径、bs worker的biz配置路径），使用upf子命令下发新索引路径
+    * 如果修改了数据分片分布（如修改partition数、增加删除索引），则需要使用start命令重启searcher，见下一节
 5. 使用gs和gt子命令查看集群状态
 6. 恢复服务
 
