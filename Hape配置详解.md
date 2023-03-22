@@ -75,7 +75,7 @@ type = local
     * envs & args：havenask进程启动参数和环境变量
 * index_config bs工作配置
     * index_info：索引信息，key为索引名
-    * partition_count：某一个表的分片数
+    * partition_count：某一个表的分片数，这里需要注意所有表的最大分片数必须等于searcher的分片数，且所有表分片数不是等于这个最大的分片数就是等于1
     * config_path：某一个表的配置路径
     * data_path: 某个表的构建全量的源数据
     * output_index_path: 某个表构建全量后索引的保存路径
