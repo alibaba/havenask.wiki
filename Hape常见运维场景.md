@@ -25,7 +25,7 @@ hape_cmd domain隔离
 # 场景三：实时写入与定期索引全量整理
 * 当前版本的haveask还不支持自动索引整理，但是支持了实时数据写入。因此需要定期做索引全量重建，以防实时写满内存以及索引碎片化
 ## 步骤1：运行bs全量任务
-1. 修改bs_plan.json中的data_path为当前要跑的全量任务源数据地址，利用hape cmd的子命令build_full_index启动bs构建全量索引
+1. 修改bs_plan.json中的data_path为当前要跑的全量任务源数据地址，利用hape cmd的子命令build_full_index启动bs构建全量索引。data_path指定的源数据路径支持多份数据文件，bs会合并为一份全量文件
 2. 参考[bs_plan.json](https://github.com/alibaba/havenask/wiki/Hape%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3#bs_planjson)中的kafka_start_timestamp参数设定全量切换后从指定时间戳开始消费实时消息。实时消息详解见[example](https://github.com/alibaba/havenask/wiki/%E5%AE%9E%E6%97%B6%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3)
 3. 利用hape cmd的gt子命令可以看到新的全量的版本号generation_id，利用gs子命令可以查看该版本全量是否完成，以及完成后的索引产出路径
 
