@@ -100,7 +100,7 @@ python bin/hape_cmd.py <sub-command> -h
     * 执行该命令后可以用gs和gt子命令检测当前集群状态
 
 ## build_full_index
-* 作用：和start子命令在--role bs下含义一致，基于hape cmd配置文件中bs_plan.json指定的最新data_path产出新索引
+* 作用：和start子命令在--role bs下含义一致（但是在多表情况下可以指定构建某一个索引），基于hape cmd配置文件中bs_plan.json指定的最新data_path产出新索引
 * 必选参数：
     * --config：hape config路径
     * --index_name: 要重新构建的索引名称
