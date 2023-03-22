@@ -36,7 +36,7 @@ python bin/hape_cmd.py <sub-command> -h
         * 多个index:part-count用逗号隔开表示多表（多份索引）
         * 需要注意的是在多份索引情况下，假定最大的partition数为N，则每个索引的数会被限制必须等于1或者N
 * 可选参数
-    * 只有需要写入实时数据时需要的参数，可以不填，目前只支持kafka消息队列
+    * 只有需要写入实时数据时需要的参数，可以不填，目前只支持kafka消息队列，使用时需要确保worker能联通kafka消息队列
     * --rt_addr：实时数据的消息队列地址
     * --index_rt_topics：每份索引对应的消息队列topic名，和--index参数里面的索引名一一对应，格式为\<index1-topic\>,\<index2-topic\>（注意，这个实时topic并非hape自动创建，而是需要消息队列中已经存在）
 ## check
