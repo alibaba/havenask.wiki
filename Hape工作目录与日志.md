@@ -24,7 +24,7 @@
     * 有关某个worker的target处理日志标识字段为[\<worker-name\>-target]
     * 有关某个worker的heartbeat处理日志标识字段为[\<worker-name\>-heartbeat]
 ## worker日志：worker-daemon.log
-* 在worker日志中一般将一个目标划分为多段执行。处理一段目标的日志一般以solve xxx为开始
+* 在worker日志中一般将一个目标划分为多段执行。处理一段目标的日志一般以solve xxx为开始，以solve xxx succeed为结束
 
 ## shell日志：shell.log
 * 在一个shell日志中的每一行中，有关于具体某个worker的目标被不同标识字段[\<worker-name\>-target]区分。在排查问题时可以利用这一点
