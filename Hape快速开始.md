@@ -15,9 +15,11 @@ cd havenask/hape
 
 # 集群物理机环境准备
 * hape分布式工具所在机器:
+    * linux系统
     * 安装了python 2.7，并将python 2.7置为默认python（推荐使用conda或者virtualenv管理）
     * 确保当前机器能够ssh免密联通worker，可以使用ssh-copy-id指令实现
 * hape worker机器: 
+    * linux系统
     * 确保集群中每一个机器上都有与上述hape工具执行命令时相同的账号以及账号对应的home目录
     * 确保当前机器能够ssh免密联通hape分布式工具所在机器
     * 确保每一个机器上安装了docker，且使用上述账号执行docker命令时无需sudo
