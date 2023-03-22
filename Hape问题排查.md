@@ -11,7 +11,7 @@
     * 如果target中包含源数据、索引、配置等路径，还需要看看这些文件是否已经下载到本地
 * 引擎进程是否启动
     * qrs和searcher引擎可以登录容器后用ps指令查看sap_server_d是否运行，如果没有运行可以在worker的heartbeat文件中找到starter字段尝试手动运行查看报错
-    * bs引擎可以登录容器后用ps指令查看startjob是否运行
+    * bs引擎可以登录容器后用linux ps指令查看startjob是否运行
 * daemon和引擎日志是否有异常
     * 以上所有异常都可以结合daemon(admin&worker)和引擎日志进行排查
 * 当一个role只有部分worker异常时，也可以尝试调用hape_cmd的start子命令进行重启
