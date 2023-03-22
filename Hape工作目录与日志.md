@@ -29,7 +29,7 @@
 ## shell日志：shell.log
 * 在一个shell日志中的每一行中，有关于具体某个worker的目标被不同标识字段[\<worker-name\>-target]区分。在排查问题时可以利用这一点
 * 每一个shell命令的具体内容，以及返回的return code、输出、错误都会写入日志中
-* 由于shell命令可以区分为本地命令和远程命令，因此还包含[\<ip\>-\<timestamp\>]的标识符
+* 由于shell命令可以区分为本地命令和远程命令，因此每行日志还包含[\<ip\>-\<timestamp\>]的标识符
 * 部分shell执行错误会抛出错误，因此可以用ERROR进行搜索
 
 ## 引擎日志：ha3.log/bs.log
