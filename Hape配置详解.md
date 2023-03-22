@@ -77,7 +77,7 @@ type = local
     * index_info：索引信息，key为索引名
     * partition_count：某一个表的分片数，这里需要注意所有表的最大分片数必须等于searcher的分片数，且所有表分片数不是等于这个最大的分片数就是等于1
     * config_path：某一个表的配置路径
-    * data_path: 某个表的构建全量的源数据
+    * data_path: 某个表的构建全量的源数据。data_path指定的源数据路径支持多份数据文件，bs会合并为一份全量文件
     * output_index_path: 某个表构建全量后索引的保存路径
     * realtime_info
         * bootstrap.servers：某一个表的实时kafka地址，该字段可选
