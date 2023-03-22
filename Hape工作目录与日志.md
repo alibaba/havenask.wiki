@@ -7,7 +7,7 @@
     * logs 为一个domain的hape tool日志
         * \<domain-name\>/admin-daemon.log为domain daemon的日志
         * \<domain-name\>/shell.log 为domain daemon执行的shell命令日志（包含本地和远程）
-* worker daemon工作目录（默认位于worker机器的~/havenask/hape/workers\<worker-name\>）
+* worker daemon工作目录（默认位于worker机器的~/havenask/hape/workers/\<worker-name\>）
     * package 为worker的装包
     * heartbeats 包含分发给worker的final-target和domain daemon会扫描的实时状态heartbeat文件
     * hape-logs/worker-daemon.log 为worker daemon日志
