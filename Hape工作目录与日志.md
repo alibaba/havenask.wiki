@@ -1,15 +1,15 @@
 # 集群工作目录
-* admin工作目录（默认情况下位于hape tool所在机器的 ~/havenask/hape/admin/domains）
+* domain daemon工作目录（默认情况下位于hape tool所在机器的 ~/havenask/hape/admin/domains）
     * heartbeats/\<domain-name\>/\<role\>/\<worker-name\>为一个domain某一个role的状态文件
         * \<worker-name\>-user-target.json为当前用户执行命令后的记录，会迅速被domain daemon消费
-        * \<worker-name\>-final-target.json为admin daemon生成的最终命令，会发给worker daemon消费
-        * \<worker-name\>-heartbeat.json为worker返回给admin的实时状态
+        * \<worker-name\>-final-target.json为domain daemon生成的最终命令，会发给worker daemon消费
+        * \<worker-name\>-heartbeat.json为worker返回给domain daemon的实时状态
     * logs 为一个domain的hape tool日志
         * \<domain-name\>/admin-daemon.log为domain daemon的日志
-        * \<domain-name\>/shell.log 为admin执行的shell命令日志（包含本地和远程）
+        * \<domain-name\>/shell.log 为domain daemon执行的shell命令日志（包含本地和远程）
 * worker daemon工作目录（默认位于worker机器的~/havenask/hape/workers\<worker-name\>）
     * package 为worker的装包
-    * heartbeats 包含分发给worker的final-target和admin会扫描的实时状态heartbeat文件
+    * heartbeats 包含分发给worker的final-target和domain daemon会扫描的实时状态heartbeat文件
     * hape-logs/worker-daemon.log 为worker daemon日志
     * hape-logs/shell.log 为worker执行的shell命令日志（包含本地和远程）
 * havenask worker工作目录（与worker daemon工作目录路径一致）
