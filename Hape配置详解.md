@@ -40,7 +40,7 @@ hadoop-java-home=xxx
     * dfs
         * havenask集群所使用的文件服务，目前支持hdfs和local（基于ssh rsync的文件分发），默认为local
         * 档dfs设置为local时，下文中的\<role\>_plan.json中的涉及文件路径的地方，路径格式为\<ip\>:\<绝对路径\>
-        * 档dfs设置为local时，需要设置hadoop-home和hadoop-java-home，并确保各个机器上hadoop home和java home都与配置文件中的一致。下文中的\<role\>_plan.json中的涉及文件路径的地方需要设置为hdfs地址。
+        * 档dfs设置为hdfs时，需要设置hadoop-home和hadoop-java-home，并确保各个机器上hadoop home和java home都与配置文件中的一致。下文中的\<role\>_plan.json中的涉及文件路径的地方需要设置为hdfs地址。
 
 
 ## 宿主机初始化配置  host_init.json
