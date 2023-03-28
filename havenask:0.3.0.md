@@ -10,12 +10,12 @@
 ## 镜像版本
 ### 开发镜像
 ```
-doker hub: havenask/ha3_dev:0.3.0
+docker hub: havenask/ha3_dev:0.3.0
 阿里云镜像: registry.cn-hangzhou.aliyuncs.com/havenask/ha3_dev:0.3.0
 ```
 ### 运行镜像
 ```
-doker hub: havenask/ha3_runtime:0.3.0
+docker hub: havenask/ha3_runtime:0.3.0
 阿里云镜像: registry.cn-hangzhou.aliyuncs.com/havenask/ha3_runtime:0.3.0
 ```
 # 功能变化列表
