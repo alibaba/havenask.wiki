@@ -21,7 +21,7 @@ cd havenask/hape
     * 确保安装了linux rsync指令用于分发文件
 * hape worker机器(如果hape工具所在机器也作为worker，那么同样要满足以下条件): 
     * linux系统
-    * 确保集群中每一个机器上都有与上述hape工具执行命令时相同的账号以及账号对应的home目录
+    * 确保集群中每一个机器上都有与上述hape工具执行命令时所在机器相同的账号以及账号对应的home目录
     * 确保当前机器能够ssh免密联通hape分布式工具所在机器
     * 确保每一个机器上安装了docker，且使用上述账号执行docker命令时无需sudo
     * 确保每一台机器上安装了linux rsync指令用于分发文件
