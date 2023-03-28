@@ -20,8 +20,6 @@ type = docker
 
 [dfs]
 type = local
-hadoop-home=xxx
-hadoop-java-home=xxx
 ```
 * 路径：conf/generated/\<domain-name\>/global.conf
 * 一般无需修改，hape全局使用的参数
