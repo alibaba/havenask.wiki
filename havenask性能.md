@@ -4,7 +4,7 @@
 测试场景 | 数据集：公开数据集（esrally官方测试集） 文档数：57万（22G） | 数据集：商品订单数据集 文档数：1亿（395G）
 测试方式 | 9万query且无重复词 | 26万query无重复词
 测试环境 | OpenSearch召回引擎版16核64G机器 | OpenSearch召回引擎版16核64G机器
-耗时 | 90 Percentile: 7.33 ms99 Percentile: 32.72 msavg 4.51ms | 90 Percentile: 3.73 ms 99 Percentile: 11.71ms avg 3.07ms
+耗时 | 90 Percentile: 7.33ms <br> 99 Percentile: 32.72ms <br> avg 4.51ms | 90 Percentile: 3.73ms <br> 99 Percentile: 11.71ms <br> avg 3.07ms
 QPS | 6490 | 8680
 索引存储 | 16G | 96G
 索引压缩率 | 72.7% | 24.3%
@@ -20,7 +20,7 @@ CPU负载 | 75% | 78%
 数据场景 | 小数据 | 中数据 | 大数据
 -- | -- | -- | --
 数据情况 | sift公开数据集100万数据128维 | deep公开数据集1000万数据96维 | 阿里巴巴内部数据集1亿数据384维
-测试机器规格 | 16 VCPU，64 GiB，本地盘存储：1788 GiB，ecs．i2gne．4xlarge | 64 vCPU，512 GiB，本地盘存储： 3576 GiB, ecs.i4r.16xlarge
+测试机器规格 | 16 VCPU, 64 GiB <br> 本地盘存储：1788 GiB <br> ecs.i2gne.4xlarge |16 VCPU, 64 GiB <br> 本地盘存储：1788 GiB <br> ecs.i2gne.4xlarge | 64 vCPU, 512 GiB <br> 本地盘存储： 3576 GiB <br> ecs.i4r.16xlarge
 原始数据大小 | 501MB | 3.6GB | 288GB
 向量算法 | Qc（int8量化） | HNSW | Qc（int8量化） | HNSW | Qc（int8量化）
 索引构建时间 | 14s | 53s | 20.6min | 48.43min | 6.29h
