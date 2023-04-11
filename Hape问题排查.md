@@ -15,6 +15,7 @@
 * daemon和引擎日志是否有异常
     * 以上所有异常都可以结合daemon(admin&worker)和引擎日志进行排查
 * 当一个role只有部分worker异常时，也可以尝试调用hape_cmd的start子命令进行重启
+* hape_cmd还提供了check子命令帮助用户检查集群配置是否有基础性错误
 
 # Bs常见异常
 * 源数据、biz config(<worker工作目录>/worker_config)没有下发
