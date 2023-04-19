@@ -58,6 +58,7 @@ python bin/hape_cmd.py <sub-command> -h
     * 执行该命令后可以用gs和gt子命令检测当前集群状态
     * 如果对于一个已经启动的role或者worker执行start，会在不删除容器的前提下发生重启
     * 当首次启动searcher没有索引时，domain daemon会自动将bs构建的索引分发到searcher上加载
+    * 当前版本由于暂时还没有searcher自动同步最新服务信息到qrs的能力，因此searcher重启后qrs也必须重启
 ## stop
 * 作用：停止havenask集群或者集群中的部分，会删除容器，但是不会删除工作文件
 * 必选参数：
