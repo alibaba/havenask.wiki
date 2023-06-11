@@ -1,4 +1,4 @@
-Docker Hub access is unstable, Alibaba Cloud image is recommended.
+Docker Hub access is unstable, Alibaba Cloud image is recommended, image platform: amd64
 
 * Runtime images: registry.cn-hangzhou.aliyuncs.com/havenask/ha3_runtime:1.0.0-beta
 
