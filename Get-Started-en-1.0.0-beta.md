@@ -21,7 +21,7 @@ To start the engine by using an image, perform the following steps:
 ```
 
 cd ~
-git clone git@github.com:alibaba/havenask.git -b 1.0.0-beta
+git clone git@github.com:alibaba/havenask.git
 cd ~/havenask/docker/havenask
 docker pull registry.cn-hangzhou.aliyuncs.com/havenask/ha3_runtime:1.0.0-beta
 ./create_container.sh <CONTAINER_NAME> registry.cn-hangzhou.aliyuncs.com/havenask/ha3_runtime:1.0.0-beta
