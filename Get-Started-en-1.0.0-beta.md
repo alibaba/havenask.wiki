@@ -42,7 +42,7 @@ docker pull registry.cn-hangzhou.aliyuncs.com/havenask/ha3_runtime:1.0.0-beta
 
 # Test the container
 
-After you start the runtime container, build the index of the test data and query engine. For more information, see [Example](https://github.com/alibaba/havenask/tree/1.0.0-beta/example).
+After you start the runtime container, build the index of the test data and query engine. For more information, see [Example](https://github.com/alibaba/havenask/tree/main/example).
 
 
 
@@ -71,7 +71,7 @@ docker pull registry.cn-hangzhou.aliyuncs.com/havenask/ha3_dev:1.0.0-beta
 ```
 
 cd ~
-git clone git@github.com:alibaba/havenask.git -b 1.0.0-beta
+git clone git@github.com:alibaba/havenask.git 
 
 ```
 
