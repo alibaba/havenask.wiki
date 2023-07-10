@@ -1,8 +1,8 @@
 Docker Hub access is unstable, Alibaba Cloud image is recommended, image platform: amd64
 
-* Runtime images: registry.cn-hangzhou.aliyuncs.com/havenask/ha3_runtime:1.0.0-beta
+* Runtime images: registry.cn-hangzhou.aliyuncs.com/havenask/ha3_runtime:1.0.0-beta2
 
-* Development images: registry.cn-hangzhou.aliyuncs.com/havenask/ha3_dev:1.0.0-beta
+* Development images: registry.cn-hangzhou.aliyuncs.com/havenask/ha3_dev:1.0.0-beta2
 
 
 
@@ -23,8 +23,8 @@ To start the engine by using an image, perform the following steps:
 cd ~
 git clone git@github.com:alibaba/havenask.git
 cd ~/havenask/docker/havenask
-docker pull registry.cn-hangzhou.aliyuncs.com/havenask/ha3_runtime:1.0.0-beta
-./create_container.sh <CONTAINER_NAME> registry.cn-hangzhou.aliyuncs.com/havenask/ha3_runtime:1.0.0-beta
+docker pull registry.cn-hangzhou.aliyuncs.com/havenask/ha3_runtime:1.0.0-beta2
+./create_container.sh <CONTAINER_NAME> registry.cn-hangzhou.aliyuncs.com/havenask/ha3_runtime:1.0.0-beta2
 
 ```
 
@@ -62,7 +62,7 @@ After you start the runtime container, build the index of the test data and quer
 
 ```
 
-docker pull registry.cn-hangzhou.aliyuncs.com/havenask/ha3_dev:1.0.0-beta
+docker pull registry.cn-hangzhou.aliyuncs.com/havenask/ha3_dev:1.0.0-beta2
 
 ```
 
@@ -82,7 +82,7 @@ git clone git@github.com:alibaba/havenask.git
 ```
 
 cd ~/havenask/docker/havenask
-./create_container.sh <CONTAINER_NAME> registry.cn-hangzhou.aliyuncs.com/havenask/ha3_dev:1.0.0-beta
+./create_container.sh <CONTAINER_NAME> registry.cn-hangzhou.aliyuncs.com/havenask/ha3_dev:1.0.0-beta2
 
 
 ```
