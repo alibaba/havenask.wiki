@@ -51,8 +51,9 @@ Havenask支持存算分离，Searcher上的索引加载采用远端分布式文�
 ## 读写统一架构
 
 <div  align="center">  
- <img src="https://github.com/alibaba/havenask/assets/115977247/9ddde6e2-7be7-4970-8b4a-3b16ff278b18"  />
+ <img src="https://github.com/alibaba/havenask/assets/115977247/025c7563-6547-4854-b7a0-3d18b0597f0d"  />
 </div>
+
 
 Havenask读写统一架构如上图所示，与读写分离架构相比有下面几个不同点：1）读写统一模式没有全量流程，所有的数据都要通过api以实时生效的方式推送到系统中；2）实时数据的推送直接写入到qrs，而不是swift中；3）每个分片对应searcher的leader进行索引整理，并将整理好的索引写入分布式系统中，follower加载整理好的索引。读写统一架构中使用swift进行wal以保证数据的安全，swift做wal的好处是不会随着searher备份的增多导致写的性能下降。读写统一架构比较适合频繁创建索引表、不需要全量数据导入、时效性要求高等场景。
 
